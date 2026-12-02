@@ -37,10 +37,10 @@ h3{font-size:19px;line-height:1.35;font-weight:500}
 p{margin:0}
 a{color:inherit}
 img,svg,video{max-width:100%}
-.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .lede{color:var(--soft);max-width:62ch;margin-top:12px}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:36px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:26px}
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
 .logo{display:flex;align-items:center;gap:10px;font:700 18px "Readex Pro",sans-serif;text-decoration:none}
@@ -58,14 +58,14 @@ nav ul a:hover{background:var(--tint);color:var(--or)}
 .btn:hover{transform:translateY(-3px)}
 .btn:focus-visible,nav a:focus-visible,.chip:focus-visible,.ways a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .btn.solid{background:#fff;color:var(--or);border-color:#fff}
-.hero .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.28);margin-top:clamp(36px,4vw,56px);border-top:1px solid rgba(255,255,255,.28)}
+.hero .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.28);margin-top:clamp(36px,4vw,56px);border-top:1px solid rgba(255,255,255,.28)}
 .hero .facts div{background:var(--or);padding:20px 4px 24px}
 .hero .facts b{display:block;font:700 clamp(24px,3vw,34px)/1.1 "Readex Pro",sans-serif}
 .hero .facts span{font-size:14.5px;color:#ffe6dc}
 .board{position:relative;aspect-ratio:1/1;max-height:560px;width:100%;align-self:end}
 .pic{position:absolute;inset:3% 7% 13% 5%;border-radius:30px;overflow:hidden;border:6px solid #fff;box-shadow:0 34px 60px -30px rgba(40,8,0,.7);background:#1b0f0a;user-select:none}
 .pic img{width:100%;height:100%;object-fit:cover;object-position:45% 40%;display:block;-webkit-user-drag:none}
-.pic::after{content:"© محمد زهير";position:absolute;inset-inline-end:14px;top:12px;font:500 12.5px "Readex Pro",sans-serif;color:#fff;opacity:.7;text-shadow:0 0 6px #0008}
+.pic::after{content:"© محمد زهير";position:absolute;inset-inline-start:14px;top:12px;font:500 12.5px "Readex Pro",sans-serif;color:#fff;opacity:.7;text-shadow:0 0 6px #0008}
 .badge{position:absolute;left:0;top:0;width:22%;height:auto}
 .badge .spin{transform-origin:60px 60px}
 .lbl{position:absolute;right:0;bottom:18%;background:#fff;color:#1b0f0a;border-radius:16px;padding:12px 18px;box-shadow:0 18px 40px -20px rgba(40,8,0,.6);direction:ltr;text-align:left}
@@ -151,7 +151,7 @@ footer .rights{color:#fff;font-weight:600;margin-top:6px}
 #efab{position:fixed;z-index:40;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;display:inline-flex;align-items:center;gap:6px;min-height:52px;padding:0 20px;border-radius:999px;background:#1b0f0a;color:#fff;border:2px solid #e5421b;font:700 16px "Readex Pro",sans-serif;text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
 #efab[hidden],body.edit #efab{display:none}
 /* intro */
-.intro{position:relative;height:250vh;background:#1b0f0a;color:#fff}
+.opening{position:relative;height:190vh;background:#1b0f0a;color:#fff}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
 .glow{position:absolute;width:120vmax;height:120vmax;border-radius:50%;background:radial-gradient(circle,rgba(229,66,27,.28),transparent 55%);animation:pulse 6s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.08);opacity:.8}}
@@ -165,7 +165,7 @@ footer .rights{color:#fff;font-weight:600;margin-top:6px}
 .hint svg{width:22px;height:22px;animation:hb 1.6s ease-in-out infinite}
 @keyframes hb{50%{transform:translateY(6px)}}
 .curtain{position:absolute;inset:0;background:var(--or);clip-path:inset(100% 0 0 0)}
-@media(prefers-reduced-motion:reduce){.intro{height:auto}.stage{position:relative;height:70svh}.tm path{fill-opacity:1;stroke-dashoffset:0}.iname{opacity:1}.curtain{display:none}}
+@media(prefers-reduced-motion:reduce){.opening{height:auto}.stage{position:relative;height:70svh}.tm path{fill-opacity:1;stroke-dashoffset:0}.iname{opacity:1}.curtain{display:none}}
 /* editor */
 #ed{display:none;max-width:980px;margin:0 auto;padding:24px max(4vw,16px) 120px}
 body.edit #site{display:none}
@@ -205,7 +205,7 @@ body.edit #ed{display:block}
 </head>
 <body>
 <div id="site">
-<section class="intro" id="intro" aria-label="مقدمة">
+<section class="opening" id="intro" aria-label="مقدمة">
   <div class="stage">
     <div class="glow"></div>
     <svg class="tm" id="tm" viewBox="-140 -20 280 260" aria-hidden="true"><path id="tp" d="M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z" pathLength="1"/></svg>
@@ -454,7 +454,11 @@ window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.return
 
 render();route();
 {const fab=$("#efab");const sync=()=>{let has=false;try{has=!!localStorage.getItem("tr_tok")}catch(x){}fab.hidden=!has};sync();addEventListener("hashchange",sync);addEventListener("storage",sync);
-let n=0,t0=0;$("#copy").addEventListener("click",()=>{const t=Date.now();n=t-t0<700?n+1:1;t0=t;if(n>=5){n=0;location.hash="edit"}});}
+let n=0,t0=0;const tap=e=>{const t=Date.now();n=t-t0<1200?n+1:1;t0=t;if(n>=5){n=0;e&&e.preventDefault&&e.preventDefault();location.hash="edit"}};
+$("#copy").addEventListener("click",tap);$("#copy").style.cursor="default";
+const lg=document.querySelector(".logo");lg.addEventListener("click",e=>{tap(e);if(n>1)e.preventDefault()});
+let hold=0;const hs=()=>{hold=setTimeout(()=>{location.hash="edit"},1500)},he=()=>clearTimeout(hold);
+lg.addEventListener("pointerdown",hs);["pointerup","pointerleave","pointercancel"].forEach(ev=>lg.addEventListener(ev,he));lg.addEventListener("contextmenu",e=>e.preventDefault());}
 if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
 {let dp=null;const ib=$("#inst"),ih=$("#ihint");const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;if(!standalone)ib.hidden=false});
