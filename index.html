@@ -140,8 +140,8 @@ nav ul a:hover{background:var(--tint);color:var(--or)}
 .ways{display:grid;gap:12px}
 .ways a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:0 22px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);text-decoration:none;font:500 17px "Readex Pro",sans-serif;transition:background .25s,color .25s,transform .25s}
 .ways a:hover{background:#fff;color:var(--or);transform:translateX(-6px)}
-.ways small{font:400 14px "IBM Plex Sans Arabic",sans-serif;opacity:.85;direction:ltr;overflow-wrap:anywhere}
-footer{background:#1b0f0a;color:#e9d6cd;padding-inline:max(5vw,16px);padding-bottom:84px}
+.ways small{font:400 14px "IBM Plex Sans Arabic",sans-serif;opacity:.85;direction:ltr;white-space:nowrap}
+footer{background:#1b0f0a;color:#e9d6cd;padding-inline:max(5vw,16px);padding-bottom:80px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;padding-block:36px}
 footer b{font:700 18px "Readex Pro",sans-serif;color:#fff}
 footer p{font-size:14.5px;line-height:1.8;color:#c9b2a8}
@@ -150,11 +150,6 @@ footer .ihint{margin-top:10px;font-size:13.5px}
 footer .rights{color:#fff;font-weight:600;margin-top:6px}
 #efab{position:fixed;z-index:40;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;display:inline-flex;align-items:center;gap:6px;min-height:52px;padding:0 20px;border-radius:999px;background:#1b0f0a;color:#fff;border:2px solid #e5421b;font:700 16px "Readex Pro",sans-serif;text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
 #efab[hidden],body.edit #efab{display:none}
-#wafab{position:fixed;z-index:40;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-end:18px;display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:#25d366;color:#fff;font:700 16px "Readex Pro",sans-serif;text-decoration:none;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:transform .25s}
-#wafab:hover{transform:translateY(-3px)}
-#wafab svg{width:28px;height:28px}
-#wafab[hidden],body.edit #wafab{display:none}
-@media(max-width:560px){#wafab span{display:none}#wafab{padding:0;width:58px;justify-content:center}}
 .share{margin-top:28px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between}
 .share .u{font:500 17px "Readex Pro",sans-serif;color:#fff;direction:ltr}
 .share small{display:block;color:#c9b2a8;font-size:13px}
@@ -321,7 +316,6 @@ body.edit #ed{display:block}
 
 <main id="ed" aria-label="لوحة التعديل"></main>
 <a id="efab" href="#edit" hidden>✏️ تعديل الموقع</a>
-<a id="wafab" href="#contact" target="_blank" rel="noopener" hidden aria-label="راسلني على واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg><span>راسلني</span></a>
 
 <script>
 {
@@ -387,7 +381,7 @@ function render(){
  const ig=String(t.ig||"").trim().replace(/^@/,"").replace(/^https:\/\/(www\.)?instagram\.com\//,"").replace(/\/.*$/,"");
  if(ig)ways.push(["إنستغرام","@"+ig,"https://instagram.com/"+encodeURIComponent(ig)]);
  const wa=String(t.wa||"").replace(/\D/g,"");
- const waLink=wa?"https://wa.me/"+wa+"?text="+encodeURIComponent("مرحباً محمد، شفت موقعك وأريد أستفسر عن خدماتك."):"";const waFab=$("#wafab");if(waFab){waFab.hidden=!wa;if(wa)waFab.href=waLink}if(wa)ways.unshift(["واتساب · خدمة العملاء","+"+wa.replace(/^(\d{3})(\d{3})(\d{3})(\d+)$/,"$1 $2 $3 $4"),waLink]);
+ const waLink=wa?"https://wa.me/"+wa+"?text="+encodeURIComponent("مرحباً محمد، شفت موقعك وأريد أستفسر عن خدماتك."):"";if(wa)ways.unshift(["واتساب · خدمة العملاء","+"+wa.replace(/^(\d{3})(\d{3})(\d{3})(\d+)$/,"$1 $2 $3 $4"),waLink]);
  const mail=String(t.mail||"").trim();
  if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail))ways.push(["البريد الإلكتروني",mail,"mailto:"+mail]);
  $("#ways").innerHTML=ways.map(w=>`<a href="${esc(w[2])}" target="_blank" rel="noopener">${w[0]}<small>${esc(w[1])}</small></a>`).join("");
