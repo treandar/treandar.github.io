@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد زهير · TREANDAR</title>
+<meta name="description" content="محمد زهير — مصمم هويات بصرية وموشن جرافيك. أعمال مختارة، فيديوهات موشن، وخدمات تصميم.">
+<meta property="og:title" content="محمد زهير · TREANDAR">
+<meta property="og:description" content="هويات بصرية، تصاميم سوشيال ميديا، وموشن جرافيك.">
+<meta property="og:image" content="me.jpg">
+<meta name="theme-color" content="#e5421b">
+<meta name="gh-repo" content="treandar/treandar.github.io">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-135 -20 270 260%27%3E%3Crect x=%27-135%27 y=%27-20%27 width=%27270%27 height=%27260%27 rx=%2750%27 fill=%27%23e5421b%27/%3E%3Cpath d=%27M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a designer's portfolio, confident and clean
+   IDEA a brand-identity board: the site behaves like his own presentation sheets
+   PICTURE an identity board in the hero (logo mark, post on a phone, motion timeline with a moving playhead)
+   COLOUR pure white ground, red-orange #E5421B dominant field, deep ember ink #1B0F0A
+   TYPE Readex Pro display + IBM Plex Sans Arabic text
+   LAYOUT laptop: orange hero, name right, board left; phone: name, board, buttons. #edit = owner-only editor */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140b07);--ink:light-dark(#1b0f0a,#fbefe9);--soft:light-dark(#6b5650,#c9b2a8);--or:#e5421b;--or2:light-dark(#ff7a45,#ff8a5a);--tint:light-dark(#fff1eb,#22130c);--line:light-dark(#f1d9cf,#3a2219);--card:light-dark(#ffffff,#1c100a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.15;font-weight:700}
+h3{font-size:19px;line-height:1.35;font-weight:500}
+p{margin:0}
+a{color:inherit}
+img,svg,video{max-width:100%}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lede{color:var(--soft);max-width:62ch;margin-top:12px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:36px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px "Readex Pro",sans-serif;text-decoration:none}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--or);display:grid;place-items:center;transition:transform .4s}.logo i svg{width:24px;height:24px}.logo:hover i{transform:rotate(-8deg)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:0;padding:0;margin-inline-start:auto}
+nav ul a{display:block;padding:8px 12px;border-radius:9px;text-decoration:none;font-size:15px;transition:background .2s,color .2s}
+nav ul a:hover{background:var(--tint);color:var(--or)}
+.hero{background:var(--or);color:#fff;padding-top:clamp(40px,5vw,72px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,84px);line-height:1.05;font-weight:700}
+.hero .role{font:500 clamp(18px,2vw,22px)/1.5 "Readex Pro",sans-serif;margin-top:18px;max-width:30ch}
+.hero .intro{margin-top:16px;max-width:52ch;color:#ffe6dc}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:500 16px "Readex Pro",sans-serif;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible,nav a:focus-visible,.chip:focus-visible,.ways a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.solid{background:#fff;color:var(--or);border-color:#fff}
+.hero .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.28);margin-top:clamp(36px,4vw,56px);border-top:1px solid rgba(255,255,255,.28)}
+.hero .facts div{background:var(--or);padding:20px 4px 24px}
+.hero .facts b{display:block;font:700 clamp(24px,3vw,34px)/1.1 "Readex Pro",sans-serif}
+.hero .facts span{font-size:14.5px;color:#ffe6dc}
+.board{position:relative;aspect-ratio:1/1;max-height:560px;width:100%;align-self:end}
+.pic{position:absolute;inset:3% 7% 13% 5%;border-radius:30px;overflow:hidden;border:6px solid #fff;box-shadow:0 34px 60px -30px rgba(40,8,0,.7);background:#1b0f0a;user-select:none}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:45% 40%;display:block;-webkit-user-drag:none}
+.pic::after{content:"© محمد زهير";position:absolute;inset-inline-end:14px;top:12px;font:500 12.5px "Readex Pro",sans-serif;color:#fff;opacity:.7;text-shadow:0 0 6px #0008}
+.badge{position:absolute;left:0;top:0;width:22%;height:auto}
+.badge .spin{transform-origin:60px 60px}
+.lbl{position:absolute;right:0;bottom:18%;background:#fff;color:#1b0f0a;border-radius:16px;padding:12px 18px;box-shadow:0 18px 40px -20px rgba(40,8,0,.6);direction:ltr;text-align:left}
+.lbl b{display:block;font:700 17px "Readex Pro",sans-serif}
+.lbl span{font-size:13px;color:#6b5650}
+.tline{position:absolute;left:10%;bottom:0;width:80%;height:auto}
+.fl0{animation:bob 9s ease-in-out -1s infinite}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.in.d1{animation-delay:.12s}.in.d2{animation-delay:.24s}.in.d3{animation-delay:.36s}.in.d4{animation-delay:.5s}
+@keyframes rv{from{opacity:0;translate:0 30px}to{opacity:1;translate:0 0}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.fl1{animation:bob 6s ease-in-out infinite}.fl2{animation:bob 7s ease-in-out -2s infinite}.fl3{animation:bob 8s ease-in-out -4s infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.spin{animation:sp 18s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.ph{animation:ph 6s linear infinite}
+@keyframes ph{from{transform:translateX(0)}to{transform:translateX(300px)}}
+.strip{background:var(--ink);color:var(--bg);overflow:hidden;padding:16px 0;white-space:nowrap}
+.strip div{display:inline-flex;gap:48px;padding-inline-end:48px;font:500 20px "Readex Pro",sans-serif;animation:mq 30s linear infinite}
+.strip span::after{content:"●";color:var(--or);margin-inline-start:48px;font-size:12px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(25%)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Readex Pro",sans-serif;cursor:pointer;transition:background .2s}
+.chip[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.work:hover{transform:translateY(-6px);box-shadow:0 18px 40px -22px rgba(229,66,27,.55)}
+.art{position:relative;aspect-ratio:4/3;background:var(--tint);user-select:none;-webkit-user-drag:none;overflow:hidden}
+.art.o{background:var(--or)}
+.art svg,.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.work:hover .art svg,.work:hover .art img{transform:scale(1.05)}
+.art::after,.frame::after{content:"© محمد زهير";position:absolute;inset-inline-start:12px;bottom:10px;font:500 12.5px "Readex Pro",sans-serif;opacity:.6;color:var(--ink);pointer-events:none;text-shadow:0 0 6px var(--bg)}
+.art.o::after,.frame::after{color:#fff;text-shadow:0 0 6px #0006}
+.work .txt{padding:18px 20px 22px}
+.tag{font-size:13.5px;color:var(--or);font-weight:600}
+.work p{color:var(--soft);font-size:15px;margin-top:6px}
+.work[hidden]{display:none}
+.motion{background:var(--tint)}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.frame{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#1b0f0a;user-select:none;transition:transform .35s}
+.reel:hover .frame{transform:translateY(-6px) rotate(-1deg)}
+.frame svg,.frame video,.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame video{z-index:1}
+.playbig{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;margin:0;background:#1b0f0a;cursor:pointer;color:#fff;z-index:1}
+.playbig span{position:absolute;inset-inline:0;bottom:48px;text-align:center;font:500 15px "Readex Pro",sans-serif}
+.playbig:focus-visible{outline:3px solid var(--or);outline-offset:-3px}
+.frame::after{z-index:2}
+.reel h3{margin-top:14px}
+.reel p{color:var(--soft);font-size:15px;margin-top:4px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.svc div{padding:26px 20px 8px 24px;border-inline-start:1px solid var(--line)}
+.svc div:first-child{border-inline-start:0;padding-inline-start:0}
+.svc svg{width:44px;height:44px;margin-bottom:14px;transition:transform .4s}
+.svc div:hover svg{transform:rotate(-8deg) scale(1.1)}
+.svc p{color:var(--soft);font-size:15px;margin-top:8px}
+.exp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 22px;padding:20px 0;border-bottom:1px solid var(--line)}
+.tl time{font:500 14.5px "Readex Pro",sans-serif;color:var(--or);white-space:nowrap;padding-top:3px}
+.tl p{color:var(--soft);font-size:15px;margin-top:4px}
+.eng{background:var(--ink);color:var(--bg);border-radius:24px;padding:clamp(24px,3vw,36px);align-self:start}
+.eng h3{font-size:22px}
+.eng .sub{opacity:.75;font-size:15px;margin-top:6px}
+.eng dl{margin:22px 0 0;display:grid;gap:16px}
+.eng dt{font-size:13.5px;color:var(--or2);font-weight:600}
+.eng dd{margin:2px 0 0}
+.cta{background:var(--or);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.cta h2{font-size:clamp(34px,5vw,60px);line-height:1.1}
+.cta p{color:#ffe6dc;margin-top:14px;max-width:46ch}
+.ways{display:grid;gap:12px}
+.ways a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:0 22px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);text-decoration:none;font:500 17px "Readex Pro",sans-serif;transition:background .25s,color .25s,transform .25s}
+.ways a:hover{background:#fff;color:var(--or);transform:translateX(-6px)}
+.ways small{font:400 14px "IBM Plex Sans Arabic",sans-serif;opacity:.85;direction:ltr;overflow-wrap:anywhere}
+footer{background:#1b0f0a;color:#e9d6cd}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;padding-block:36px}
+footer b{font:700 18px "Readex Pro",sans-serif;color:#fff}
+footer p{font-size:14.5px;line-height:1.8;color:#c9b2a8}
+footer .rights{color:#fff;font-weight:600;margin-top:6px}
+/* intro */
+.intro{position:relative;height:250vh;background:#1b0f0a;color:#fff}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.glow{position:absolute;width:120vmax;height:120vmax;border-radius:50%;background:radial-gradient(circle,rgba(229,66,27,.28),transparent 55%);animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08);opacity:.8}}
+.tm{position:absolute;width:min(46vw,300px);height:auto;top:50%;left:50%;transform:translate(-50%,-56%);will-change:transform}
+.tm path{fill:#e5421b;fill-opacity:0;stroke:#e5421b;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;stroke-linejoin:round}
+.iname{position:absolute;left:0;right:0;top:58%;text-align:center;opacity:0;padding:0 16px}
+.iname span{display:block;font:700 clamp(40px,8vw,96px)/1.05 "Readex Pro",sans-serif}
+.iname b{display:block;font:500 clamp(15px,2vw,20px) "Readex Pro",sans-serif;color:#ff8a5a;letter-spacing:.3em;margin-top:10px;direction:ltr}
+.iname i{display:block;font-style:normal;color:#c9b2a8;margin-top:6px}
+.hint{position:absolute;bottom:28px;left:0;right:0;text-align:center;color:#e9d6cd;font-size:15px;display:grid;justify-items:center;gap:2px}
+.hint svg{width:22px;height:22px;animation:hb 1.6s ease-in-out infinite}
+@keyframes hb{50%{transform:translateY(6px)}}
+.curtain{position:absolute;inset:0;background:var(--or);clip-path:inset(100% 0 0 0)}
+@media(prefers-reduced-motion:reduce){.intro{height:auto}.stage{position:relative;height:70svh}.tm path{fill-opacity:1;stroke-dashoffset:0}.iname{opacity:1}.curtain{display:none}}
+/* editor */
+#ed{display:none;max-width:980px;margin:0 auto;padding:24px max(4vw,16px) 120px}
+body.edit #site{display:none}
+body.edit #ed{display:block}
+.ebar{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px max(4vw,16px);background:var(--ink);color:var(--bg);margin:-24px calc(-1*max(4vw,16px)) 24px}
+.ebar b{font:700 17px "Readex Pro",sans-serif}
+.ebar .btn{min-height:44px;padding:0 18px}
+.ebar .save{background:var(--or);border-color:var(--or);color:#fff}
+.ebar .save:disabled{opacity:.5;cursor:default;transform:none}
+#msg{font-size:14px;opacity:.85}
+.es{border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:18px;background:var(--card)}
+.es>h3{font-size:20px;margin-bottom:4px}
+.es>p.h{color:var(--soft);font-size:14px;margin-bottom:14px}
+.fld{display:grid;gap:4px;margin-bottom:12px}
+.fld label{font-size:14px;font-weight:600}
+.fld input,.fld textarea,.fld select{font:16px "IBM Plex Sans Arabic",sans-serif;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.fld textarea{min-height:84px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--or)}
+.item{border:1px dashed var(--line);border-radius:14px;padding:14px;margin-bottom:12px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.item.nm{grid-template-columns:minmax(0,1fr)}
+.thumb{aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--tint);position:relative}
+.thumb.v{aspect-ratio:9/16}
+.thumb img,.thumb video,.thumb svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.up{display:block;margin-top:8px;font-size:14px}
+.up input{font-size:14px;width:100%}
+.irow{display:flex;flex-wrap:wrap;gap:8px}
+.mini{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px "Readex Pro",sans-serif;cursor:pointer}
+.mini.del{color:#c62d0e}
+.mini.add{background:var(--or);color:#fff;border-color:var(--or)}
+.gate{max-width:520px;margin:12vh auto;text-align:center;padding:0 16px}
+.gate p{color:var(--soft);margin:12px 0 20px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reels{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc div:nth-child(3){border-inline-start:0;padding-inline-start:0}.exp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .wrap,.cta .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.board{max-height:420px;max-width:440px;margin-inline:auto}nav ul{margin-inline-start:0;width:100%;overflow-x:auto;flex-wrap:nowrap}nav ul a{white-space:nowrap}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}.reels{gap:14px}.svc{grid-template-columns:minmax(0,1fr)}.svc div{border-inline-start:0;padding-inline-start:0;border-bottom:1px solid var(--line)}.tl li{grid-template-columns:minmax(0,1fr)}.lbl{padding:8px 12px}.lbl b{font-size:14px}.lbl span{font-size:12px}.item{grid-template-columns:110px minmax(0,1fr)}.strip div{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="site">
+<section class="intro" id="intro" aria-label="مقدمة">
+  <div class="stage">
+    <div class="glow"></div>
+    <svg class="tm" id="tm" viewBox="-140 -20 280 260" aria-hidden="true"><path id="tp" d="M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z" pathLength="1"/></svg>
+    <div class="iname" id="iname"><span>محمد زهير</span><b>TREANDAR</b><i>هوية · موشن · تصميم</i></div>
+    <p class="hint" id="hint">مرّر للأسفل<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></p>
+    <div class="curtain" id="curtain"></div>
+  </div>
+</section>
+<nav aria-label="القائمة">
+  <div class="wrap">
+    <a class="logo" href="#top"><i><svg viewBox="-135 -20 270 260" aria-hidden="true"><path d="M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z" fill="#fff"/></svg></i><span data-t="brandName">محمد زهير</span></a>
+    <ul>
+      <li><a href="#works">الأعمال</a></li>
+      <li><a href="#motion">الموشن والمونتاج</a></li>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#experience">الخبرات</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1 class="in" data-t="name">محمد زهير</h1>
+      <p class="role in d1" data-t="role">مصمم هويات بصرية وموشن جرافيك، ومهندس نفط قيد التخرج</p>
+      <p class="intro in d2" data-t="intro">أبني للعلامات التجارية هوية واضحة تُعرف من النظرة الأولى، وأحوّلها إلى محتوى وفيديوهات تتحرك وتُقنع. أجمع بين حسّ المصمم ودقة المهندس، فكل تفصيلة في عملي لها سبب.</p>
+      <div class="btns in d3">
+        <a class="btn solid" href="#works">شاهد أعمالي</a>
+        <a class="btn" href="#contact">ابدأ مشروعك معي</a>
+      </div>
+    </div>
+    <div class="board in d2" aria-label="صورة محمد زهير">
+      <div class="pic fl0"><img id="photo" src="me.jpg" alt="محمد زهير" draggable="false"></div>
+      <svg class="badge fl2" viewBox="0 0 120 120" aria-hidden="true"><g class="spin"><circle cx="60" cy="60" r="56" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 9"/></g><circle cx="60" cy="60" r="44" fill="#1b0f0a"/><circle cx="60" cy="60" r="38" fill="none" stroke="#e5421b" stroke-width="1" opacity=".5"/><path transform="translate(60 31) scale(.25)" d="M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z" fill="#e5421b"/></svg>
+      <div class="lbl fl3"><b>Identity · Motion</b><span>Brand systems that move</span></div>
+      <svg class="tline fl1" viewBox="0 0 440 80" aria-hidden="true"><defs><clipPath id="tlc"><rect width="440" height="80" rx="18"/></clipPath></defs><rect width="440" height="80" rx="18" fill="#1b0f0a"/><g clip-path="url(#tlc)"><rect x="30" y="20" width="150" height="14" rx="7" fill="#e5421b"/><rect x="190" y="20" width="110" height="14" rx="7" fill="#ff9b73"/><rect x="80" y="46" width="200" height="14" rx="7" fill="#5a3a2e"/><rect x="290" y="46" width="120" height="14" rx="7" fill="#e5421b"/><g fill="#fff"><path d="M30 27l6-6 6 6-6 6z"/><path d="M180 27l6-6 6 6-6 6z"/><path d="M294 53l6-6 6 6-6 6z"/></g><g class="ph"><rect x="110" y="10" width="3" height="60" fill="#fff"/><path d="M104 8h15l-7.5 9z" fill="#fff"/></g></g></svg>
+    </div>
+  </div>
+  <div class="wrap"><div class="facts in d4" id="facts"></div></div>
+</header>
+
+<div class="strip" aria-hidden="true"><div id="strip"></div></div>
+
+<section class="band" id="works">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <h2>أعمال مختارة</h2>
+        <p class="lede" data-t="worksIntro"></p>
+      </div>
+      <div class="filters" role="group" aria-label="تصفية الأعمال" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band motion" id="motion">
+  <div class="wrap">
+    <div class="head rv"><div><h2>موشن جرافيك ومونتاج</h2><p class="lede" data-t="motionIntro"></p></div></div>
+    <div class="reels" id="reels"></div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head rv"><div><h2>ماذا أقدّم</h2><p class="lede">خدمات متكاملة من أول فكرة لحد آخر إطار في الفيديو.</p></div></div>
+    <div class="svc rv" id="svc"></div>
+  </div>
+</section>
+
+<section class="band" id="experience" style="padding-top:0">
+  <div class="wrap exp">
+    <div class="rv"><h2>الخبرات</h2><ol class="tl" id="tl"></ol></div>
+    <aside class="eng rv">
+      <h3>الجانب الهندسي</h3>
+      <p class="sub" data-t="engSub"></p>
+      <dl>
+        <div><dt>مشروع التخرج</dt><dd data-t="engProject"></dd></div>
+        <div><dt>برامج هندسية</dt><dd data-t="engTools"></dd></div>
+        <div><dt>عضوية مهنية</dt><dd data-t="engMember"></dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <div class="rv"><h2 data-t="ctaTitle"></h2><p data-t="ctaText"></p></div>
+    <div class="ways rv" id="ways"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b data-t="brandFull"></b><p class="rights" id="copy"></p></div>
+    <p data-t="notice"></p>
+  </div>
+</footer>
+</div>
+
+<main id="ed" aria-label="لوحة التعديل"></main>
+
+<script>
+{
+const ART={
+ zoom:[1,`<g fill="none" stroke="#fff" stroke-width="9"><circle cx="150" cy="128" r="42"/><circle cx="250" cy="128" r="42"/><path d="M192 124q8-10 16 0"/><path d="M108 120l-34-14M292 120l34-14"/></g><text x="200" y="228" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="44" fill="#fff" letter-spacing="8">ZOOM</text>`],
+ mada:[0,`<circle cx="270" cy="120" r="34" fill="#e5421b"/><text x="200" y="190" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="104" fill="var(--ink)">مدى</text><rect x="120" y="222" width="160" height="6" rx="3" fill="#e5421b"/>`],
+ spe:[0,`<rect x="110" y="40" width="180" height="220" rx="14" fill="var(--card)" stroke="#e5421b" stroke-width="3"/><rect x="110" y="40" width="180" height="56" rx="14" fill="#e5421b"/><text x="200" y="76" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="20" fill="#fff">WORKSHOP</text><rect x="130" y="116" width="140" height="12" rx="6" fill="var(--ink)"/><rect x="130" y="138" width="100" height="9" rx="4.5" fill="#e5421b" opacity=".5"/><circle cx="160" cy="200" r="22" fill="#e5421b" opacity=".85"/><circle cx="240" cy="200" r="22" fill="#e5421b" opacity=".4"/>`],
+ travel:[1,`<circle cx="290" cy="90" r="30" fill="#ffb08f"/><path d="M40 250q90-60 170-30t150-40" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/><g transform="translate(200 150) rotate(-18)" fill="#fff"><path d="M-46 0h80q14 0 14 6t-14 6h-80z"/><path d="M0 0l-22-36h12l30 36zM0 12l-22 36h12l30-36zM-40 0l-10-16h8l12 16z"/></g>`],
+ solar:[0,`<circle cx="300" cy="80" r="36" fill="#e5421b"/><g stroke="#e5421b" stroke-width="5" stroke-linecap="round"><path d="M300 22v-10M300 148v-10M242 80h-10M368 80h-10"/></g><g transform="translate(80 140) skewX(-18)"><rect width="200" height="110" rx="6" fill="var(--ink)"/><g stroke="var(--tint)" stroke-width="4"><path d="M50 0v110M100 0v110M150 0v110M0 37h200M0 74h200"/></g></g>`],
+ student:[1,`<g fill="#fff"><rect x="120" y="168" width="170" height="26" rx="5"/><rect x="132" y="138" width="150" height="26" rx="5" opacity=".75"/><rect x="114" y="108" width="160" height="26" rx="5" opacity=".5"/></g><path d="M150 80l50-26 50 26-50 26z" fill="#1b0f0a"/><path d="M240 85v26" stroke="#1b0f0a" stroke-width="4"/>`],
+ blank:[1,`<g fill="none" stroke="#fff" stroke-width="3" opacity=".7"><rect x="150" y="90" width="100" height="100" rx="18"/><circle cx="200" cy="140" r="22"/></g>`]
+};
+const RART={
+ elite:`<g transform="translate(90 220)"><rect x="-62" y="-30" width="124" height="60" rx="30" fill="#e5421b"/><path d="M-36-6v12M-42 0h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="30" cy="-6" r="6" fill="#fff"/><circle cx="42" cy="6" r="6" fill="#fff"/></g>`,
+ logo:`<g transform="translate(90 210)"><rect x="-44" y="-44" width="88" height="88" rx="22" fill="#e5421b" transform="rotate(12)"/><circle r="22" fill="#fff"/></g><rect x="40" y="290" width="100" height="10" rx="5" fill="#fff"/><rect x="55" y="308" width="70" height="8" rx="4" fill="#ff9b73"/>`,
+ interior:`<g stroke="#ff9b73" stroke-width="2" fill="none"><path d="M0 120l60 60h60l60-60M60 180v120M120 180v120M0 360l60-60h60l60 60"/></g><rect x="70" y="220" width="40" height="44" rx="4" fill="#e5421b"/><rect x="62" y="262" width="56" height="10" rx="3" fill="#fff"/>`,
+ zoom:`<g fill="none" stroke="#e5421b" stroke-width="6"><circle cx="66" cy="210" r="22"/><circle cx="114" cy="210" r="22"/><path d="M88 206q2-5 4 0"/></g><text x="90" y="270" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="20" fill="#fff" letter-spacing="4">ZOOM</text>`,
+ blank:`<rect x="50" y="190" width="80" height="80" rx="18" fill="none" stroke="#e5421b" stroke-width="3"/>`
+};
+const SICON=[`<rect x="6" y="6" width="32" height="32" rx="9" fill="#e5421b"/><circle cx="22" cy="22" r="7" fill="#fff"/>`,`<rect x="10" y="4" width="24" height="36" rx="5" fill="none" stroke="#e5421b" stroke-width="3"/><rect x="15" y="10" width="14" height="12" rx="2" fill="#e5421b"/>`,`<rect x="4" y="10" width="36" height="24" rx="6" fill="#e5421b"/><path d="M19 16v12l10-6z" fill="#fff"/>`,`<path d="M6 34l10-12 8 7 14-19" fill="none" stroke="#e5421b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`];
+const CATS={id:"هويات بصرية",social:"سوشيال ميديا",motion:"موشن",other:"أخرى"};
+const DEF={
+ t:{brandName:"محمد زهير",name:"محمد زهير",role:"مصمم هويات بصرية وموشن جرافيك، ومهندس نفط قيد التخرج",intro:"أبني للعلامات التجارية هوية واضحة تُعرف من النظرة الأولى، وأحوّلها إلى محتوى وفيديوهات تتحرك وتُقنع. أجمع بين حسّ المصمم ودقة المهندس، فكل تفصيلة في عملي لها سبب.",worksIntro:"هويات بصرية وتصاميم سوشيال ميديا لعلامات حقيقية، كل مشروع يبدأ من فهم الجمهور وينتهي بنظام بصري متكامل.",motionIntro:"إعلانات قصيرة، فيديوهات تعريفية بلهجة قريبة من الناس، وريلز سينمائية. إيقاع مدروس، انتقالات نظيفة، ورسالة تصل خلال ثوانٍ.",engSub:"بكالوريوس هندسة النفط، جامعة كربلاء · 2023 – 2027",engProject:"نمذجة وتحسين انتقال الرمل في الأنابيب المائلة والحد من تراكمه أثناء جريان النفط الخام، باستخدام ANSYS.",photo:"",engTools:"Petrel · ANSYS",engMember:"عضو في جمعية مهندسي البترول SPE منذ 3 سنوات.",ctaTitle:"عندك علامة تستحق تنشاف؟",ctaText:"خلّينا نبني هويتها ونحرّكها. أرسل لي فكرتك وأرجع لك بتصوّر واضح وخطة تنفيذ.",brandFull:"محمد زهير · TREANDAR",rights:"محمد زهير. جميع الحقوق محفوظة.",notice:"جميع التصاميم والفيديوهات والنصوص المعروضة في هذا الموقع من إعداد محمد زهير، ومحمية بحقوق الملكية الفكرية. يُمنع نسخها أو إعادة نشرها أو استخدامها تجارياً بأي شكل دون إذن خطّي مسبق. العلامات التجارية للعملاء تعود لأصحابها.",ig:"",wa:"",mail:""},
+ facts:[{b:"+3 سنوات",s:"محرر الفيديو الرئيسي في فرع SPE"},{b:"نائب الرئيس",s:"فرع SPE في جامعة كربلاء"},{b:"شركات وعلامات",s:"سياحة، طاقة شمسية، خدمات طلابية وأكثر"}],
+ works:[
+  {t:"ZOOM للنظارات",c:"id",tag:"هوية بصرية كاملة",d:"تصميم الشعار ونظام الهوية وعرضها كحساب إنستغرام متكامل مع فيديو Case Study.",art:"zoom",img:""},
+  {t:"مدى",c:"id",tag:"شعار نصّي",d:"شعار لمشروع خدمات طلابية جامعية، الحرف «م» مبني من علامة الصفحة الأصلية.",art:"mada",img:""},
+  {t:"فرع SPE جامعة كربلاء",c:"social",tag:"تصاميم ورش ونشر",d:"قيادة فريق التصميم وتصميم منشورات الورش التقنية بهوية الفرع الثابتة.",art:"spe",img:""},
+  {t:"شركة سفر وسياحة",c:"social",tag:"إدارة وتصميم صفحات",d:"محتوى شهري متكامل، عروض رحلات، وتصاميم تحافظ على شخصية العلامة.",art:"travel",img:""},
+  {t:"شركة ألواح طاقة شمسية",c:"social",tag:"حملات سوشيال ميديا",d:"تصاميم توعوية وإعلانية تبسّط فكرة الطاقة النظيفة وتحوّلها لقرار شراء.",art:"solar",img:""},
+  {t:"خدمات طلابية جامعية",c:"social",tag:"هوية محتوى",d:"قوالب منشورات وقصص بنظام ألوان ثابت يسهّل النشر اليومي.",art:"student",img:""}],
+ reels:[
+  {t:"إعلان Elite Store",d:"إعلان 30 ثانية لمتجر اشتراكات وحسابات ألعاب.",art:"elite",m:"",mt:""},
+  {t:"موشن تعريفي لشركة شعارات",d:"30 ثانية بلهجة عراقية تشرح العرض بوضوح.",art:"logo",m:"",mt:""},
+  {t:"فيديوهات تصميم داخلي",d:"تحويل رندرات معمارية لمشاهد سينمائية بالذكاء الاصطناعي مع موسيقى.",art:"interior",m:"",mt:""},
+  {t:"ريل هوية ZOOM",d:"Case Study لهوية علامة نظارات بتعليق صوتي.",art:"zoom",m:"",mt:""}],
+ svc:[{t:"الهوية البصرية",d:"شعار، ألوان، خطوط، ودليل استخدام يضمن ظهور العلامة بشكل ثابت في كل مكان."},{t:"تصميم السوشيال ميديا",d:"منشورات وقصص وقوالب متناسقة ترفع حضور الصفحة وتخدم أهدافها."},{t:"موشن جرافيك ومونتاج",d:"إعلانات وفيديوهات تعريفية وريلز بإيقاع احترافي وتحريك نظيف."},{t:"إدارة الصفحات",d:"خطة محتوى، نشر منتظم، ومتابعة تحافظ على صوت العلامة وجمهورها."}],
+ tl:[{w:"2026 – الآن",t:"نائب رئيس فرع SPE الطلابي، جامعة كربلاء",d:"إدارة مهام الفرق وتنسيقها: التصميم، النشر، والدورات."},{w:"3 سنوات",t:"محرر الفيديو الرئيسي، فرع SPE",d:"مونتاج وموشن لفعاليات الفرع وورشه ومحتواه."},{w:"سابقاً",t:"قائد فريق التصميم، فرع SPE",d:"قيادة الفريق وتدريب الأعضاء على التصميم، بعد العمل عضواً في الفريق."},{w:"مستقل",t:"مصمم ومدير سوشيال ميديا",d:"إدارة وتصميم صفحات لشركات في السياحة والطاقة الشمسية والخدمات الطلابية، ومشاريع هوية وموشن لعملاء متعددين."}]
+};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PREV={};const safeUrl=u=>typeof u==="string"&&(/^media\/[\w.\-]+$/.test(u)||u==="me.jpg"||u.startsWith("https://"))?(PREV[u]||u):"";
+const clone=o=>JSON.parse(JSON.stringify(o));
+const merge=d=>{const c=clone(DEF);if(!d||typeof d!=="object")return c;if(d.t&&typeof d.t==="object")Object.assign(c.t,d.t);for(const k of["facts","works","reels","svc","tl"])if(Array.isArray(d[k]))c[k]=d[k];return c};
+let C=clone(DEF),filter="all";
+
+function render(){
+ const t=C.t;
+ document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]??""});
+ {const ph=safeUrl(t.photo);$("#photo").src=ph||"me.jpg"}
+ $("#copy").textContent=`© ${new Date().getFullYear()} ${t.rights}`;
+ $("#facts").innerHTML=C.facts.map(f=>`<div><b>${esc(f.b)}</b><span>${esc(f.s)}</span></div>`).join("");
+ const words=C.svc.map(s=>`<span>${esc(s.t)}</span>`).join("");
+ $("#strip").innerHTML=words+words+words+words;
+ const used=[...new Set(C.works.map(w=>w.c))].filter(c=>CATS[c]);
+ if(filter!=="all"&&!used.includes(filter))filter="all";
+ $("#filters").innerHTML=[["all","الكل"],...used.map(c=>[c,CATS[c]])].map(([k,l])=>`<button class="chip" id="f-${k}" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join("");
+ $("#grid").innerHTML=C.works.map(w=>{const img=safeUrl(w.img);const a=ART[w.art]||ART.blank;return `<article class="work rv" data-c="${esc(w.c)}"${filter!=="all"&&w.c!==filter?" hidden":""}><div class="art${img?"":a[0]?" o":""}">${img?`<img src="${esc(img)}" alt="${esc(w.t)}" loading="lazy" draggable="false">`:`<svg viewBox="0 0 400 300" aria-hidden="true">${a[1]}</svg>`}</div><div class="txt"><span class="tag">${esc(w.tag)}</span><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p></div></article>`}).join("");
+ $("#reels").innerHTML=C.reels.map(r=>{const m=safeUrl(r.m);const parts=(Array.isArray(r.parts)?r.parts:[]).map(safeUrl).filter(Boolean);let media;if(m&&r.mt==="video"&&parts.length>1)media=`<button class="playbig" data-parts="${esc(JSON.stringify(parts))}" data-mime="${esc(r.mime||"video/webm")}" aria-label="تشغيل ${esc(r.t)}"><svg viewBox="0 0 180 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${RART[r.art]||RART.blank}<circle cx="90" cy="150" r="30" fill="#e5421b"/><path d="M82 136v28l24-14z" fill="#fff"/></svg><span>تشغيل الفيديو</span></button>`;else if(m&&r.mt==="video")media=`<video src="${esc(m)}" muted loop playsinline autoplay preload="metadata" controls controlslist="nodownload" disablepictureinpicture></video>`;else if(m)media=`<img src="${esc(m)}" alt="${esc(r.t)}" draggable="false">`;else media=`<svg viewBox="0 0 180 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${RART[r.art]||RART.blank}<circle cx="90" cy="120" r="24" fill="#fff" opacity=".95"/><path d="M84 108v24l20-12z" fill="#e5421b"/><rect x="16" y="336" width="148" height="4" rx="2" fill="#5a3a2e"/><rect x="16" y="336" width="62" height="4" rx="2" fill="#e5421b"/></svg>`;return `<article class="reel rv"><div class="frame">${media}</div><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p></article>`}).join("");
+ $("#svc").innerHTML=C.svc.map((s,i)=>`<div><svg viewBox="0 0 44 44" aria-hidden="true">${SICON[i%4]}</svg><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></div>`).join("");
+ $("#tl").innerHTML=C.tl.map(x=>`<li><time>${esc(x.w)}</time><div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></div></li>`).join("");
+ const ways=[];
+ const ig=String(t.ig||"").trim().replace(/^@/,"").replace(/^https:\/\/(www\.)?instagram\.com\//,"").replace(/\/.*$/,"");
+ if(ig)ways.push(["إنستغرام","@"+ig,"https://instagram.com/"+encodeURIComponent(ig)]);
+ const wa=String(t.wa||"").replace(/\D/g,"");
+ if(wa)ways.push(["واتساب","+"+wa,"https://wa.me/"+wa]);
+ const mail=String(t.mail||"").trim();
+ if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail))ways.push(["البريد الإلكتروني",mail,"mailto:"+mail]);
+ $("#ways").innerHTML=ways.map(w=>`<a href="${esc(w[2])}" target="_blank" rel="noopener">${w[0]}<small>${esc(w[1])}</small></a>`).join("");
+ document.querySelectorAll(".art,.frame").forEach(el=>{el.addEventListener("contextmenu",e=>e.preventDefault());el.addEventListener("dragstart",e=>e.preventDefault())});
+}
+$("#filters").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b?"true":"false"));document.querySelectorAll(".work").forEach(w=>{w.hidden=!(filter==="all"||w.dataset.c===filter)})});
+
+$("#reels").addEventListener("click",async e=>{const b=e.target.closest(".playbig");if(!b||b.dataset.busy)return;b.dataset.busy="1";let parts=[];try{parts=JSON.parse(b.dataset.parts)}catch(x){}parts=parts.map(safeUrl).filter(Boolean);const sp=b.querySelector("span");try{const bl=[];for(let j=0;j<parts.length;j++){sp.textContent=`جارِ التحميل ${Math.round(j/parts.length*100)}%`;const r=await fetch(parts[j]);if(!r.ok)throw new Error("f");bl.push(await r.blob())}const v=document.createElement("video");v.src=URL.createObjectURL(new Blob(bl,{type:b.dataset.mime||"video/webm"}));v.controls=true;v.playsInline=true;v.autoplay=true;v.setAttribute("controlslist","nodownload");v.addEventListener("contextmenu",x=>x.preventDefault());b.replaceWith(v);v.play().catch(()=>{})}catch(x){sp.textContent="ما اشتغل، جرّب مرة ثانية";delete b.dataset.busy}});
+/* ---------- editor ---------- */
+let db=null,assets=null,canEdit=null,D=null,dirty=false,saving=false,ready=false,busy=false;
+const MB=1048576,LIM=90*MB,pend={};
+const fmt=b=>(b/MB).toFixed(b<10*MB?1:0)+" ميغا";
+async function shrinkImg(f){const bm=await createImageBitmap(f);const sc=Math.min(1,2400/Math.max(bm.width,bm.height));const c=document.createElement("canvas");c.width=Math.max(1,Math.round(bm.width*sc));c.height=Math.max(1,Math.round(bm.height*sc));c.getContext("2d").drawImage(bm,0,0,c.width,c.height);let q=.9,b=null;for(let n=0;n<5;n++){b=await new Promise(r=>c.toBlob(r,"image/webp",q));if(!b||b.type!=="image/webp")b=await new Promise(r=>c.toBlob(r,"image/jpeg",q));if(b&&b.size<=LIM)break;q-=.15}if(f.size<=LIM&&b&&f.size<=b.size)return f;if(!b||b.size>LIM)throw new Error("big");return new File([b],"img."+(b.type==="image/webp"?"webp":"jpg"),{type:b.type})}
+function reencode(f,prog){return new Promise(async(res,rej)=>{const url=URL.createObjectURL(f);const v=document.createElement("video");v.src=url;v.playsInline=true;v.preload="auto";v.style.cssText="position:fixed;left:0;top:0;width:2px;height:2px;opacity:.01;pointer-events:none";document.body.appendChild(v);let ac=null,wl=null,wd=0;const vis=()=>{if(document.visibilityState==="visible"){if(!v.ended)v.play().catch(()=>{});navigator.wakeLock&&navigator.wakeLock.request("screen").then(l=>{wl=l}).catch(()=>{})}};const clean=()=>{clearInterval(wd);document.removeEventListener("visibilitychange",vis);try{wl&&wl.release()}catch(x){}try{v.pause()}catch(x){}v.remove();URL.revokeObjectURL(url);try{ac&&ac.close()}catch(x){}};try{try{wl=await navigator.wakeLock.request("screen")}catch(x){}document.addEventListener("visibilitychange",vis);await new Promise((ok,no)=>{v.onloadedmetadata=ok;v.onerror=()=>no(new Error("read"))});const W0=v.videoWidth||720,H0=v.videoHeight||1280,sc=Math.min(1,1280/Math.max(W0,H0));const c=document.createElement("canvas");c.width=Math.round(W0*sc/2)*2;c.height=Math.round(H0*sc/2)*2;const x=c.getContext("2d");const st=c.captureStream(30);try{ac=new(window.AudioContext||window.webkitAudioContext)();const so=ac.createMediaElementSource(v);const de=ac.createMediaStreamDestination();so.connect(de);de.stream.getAudioTracks().forEach(t=>st.addTrack(t));await ac.resume()}catch(x2){}const types=["video/mp4;codecs=avc1.42E01F,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"];const mime=window.MediaRecorder&&types.find(t=>MediaRecorder.isTypeSupported(t));if(!mime)throw new Error("rec");const dur=isFinite(v.duration)?v.duration:0;const vb=Math.max(1200000,Math.min(4000000,dur?Math.floor(60*MB*8/dur):2500000));const rec=new MediaRecorder(st,{mimeType:mime,videoBitsPerSecond:vb,audioBitsPerSecond:128000});const ch=[];rec.ondataavailable=ev=>{if(ev.data&&ev.data.size)ch.push(ev.data)};const done=new Promise(ok=>{rec.onstop=ok});let on=true;const draw=()=>{if(!on)return;x.drawImage(v,0,0,c.width,c.height);prog(dur?Math.min(1,v.currentTime/dur):0);if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(draw);else requestAnimationFrame(draw)};let failed=null;const fin=()=>{if(!on)return;on=false;clearInterval(wd);setTimeout(()=>{if(rec.state!=="inactive")rec.stop()},400)};v.onended=fin;let lastT=-1,still=0;wd=setInterval(()=>{if(!on)return;if(v.paused&&!v.ended)v.play().catch(()=>{});if(Math.abs(v.currentTime-lastT)<.05){still++}else{still=0;lastT=v.currentTime}if(still>=8&&dur&&v.currentTime>=dur-2)fin();else if(still>=40){failed=new Error("stall");fin()}},1000);rec.start(1000);await v.play();draw();await done;if(failed)throw failed;clean();res(new Blob(ch,{type:mime.split(";")[0]}))}catch(er){clean();rej(er)}})}
+const GH={o:"",r:""};{const m=document.querySelector('meta[name="gh-repo"]');const v=m&&m.content||"";if(v.includes("/")){[GH.o,GH.r]=v.split("/")}else if(location.hostname.endsWith(".github.io")){GH.o=location.hostname.split(".")[0];const seg=location.pathname.split("/").filter(Boolean)[0];GH.r=seg&&!seg.includes(".")?seg:location.hostname}}
+let TOK="";try{TOK=localStorage.getItem("tr_tok")||""}catch(x){}
+const api=(path,opt={})=>fetch(`https://api.github.com/repos/${GH.o}/${GH.r}/${path}`,{...opt,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+TOK,...(opt.body?{"Content-Type":"application/json"}:{})}});
+const b64file=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=no;r.readAsDataURL(f)});
+const b64txt=t=>btoa(unescape(encodeURIComponent(t)));
+const uploader={upload:async f=>{const ext=((f.name||"").match(/\.([a-z0-9]{2,5})$/i)||[,""])[1].toLowerCase()||(f.type.split("/")[1]||"bin").replace(/[^a-z0-9]/g,"");const name=`${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}.${ext}`;const res=await api("contents/media/"+name,{method:"PUT",body:JSON.stringify({message:"رفع "+name,content:await b64file(f)})});if(!res.ok)throw new Error("up"+res.status);const url="media/"+name;PREV[url]=URL.createObjectURL(f);return{url}}};
+async function ghSave(data){let sha;const g=await api("contents/content.json?ref=HEAD");if(g.ok)sha=(await g.json()).sha;const res=await api("contents/content.json",{method:"PUT",body:JSON.stringify({message:"تحديث محتوى الموقع",content:b64txt(JSON.stringify({data},null,1)),...(sha?{sha}:{})})});if(!res.ok)throw new Error("save"+res.status)}
+async function ghCheck(){if(!TOK||!GH.o)return false;try{const r=await api("");if(!r.ok)return false;const j=await r.json();return !!(j.permissions&&j.permissions.push)}catch(x){return false}}
+async function upParts(blob,prog){const parts=[];const n=Math.ceil(blob.size/LIM);const ext=blob.type.includes("mp4")?"mp4":"webm";for(let j=0;j<n;j++){const sl=blob.slice(j*LIM,(j+1)*LIM,blob.type);const r=await uploader.upload(new File([sl],`reel-${j+1}.${ext}`,{type:blob.type}));parts.push(r.url||("/_blob/"+r.id));prog(j+1,n)}return parts}
+const PEND=(k,i)=>{const f=pend[k+"."+i];return f?`<p style="font-size:13.5px;color:var(--soft);margin:8px 0 6px">${fmt(f.size)}، راح أضغطه هنا</p><div class="irow"><button class="mini add" data-comp="${k}.${i}">ضغط ورفع</button><button class="mini" data-raw="${k}.${i}">رفع بدون ضغط</button></div><p style="font-size:13px;color:var(--soft);margin-top:6px">«بدون ضغط» أسرع ويحافظ على الجودة، بس الفيديو يصير ثقيل على الزبون.</p>`:""};
+const TF=[["name","الاسم بالواجهة"],["brandName","الاسم بالقائمة العلوية"],["role","المسمّى تحت الاسم"],["intro","النبذة التعريفية","ta"],["worksIntro","مقدمة قسم الأعمال","ta"],["motionIntro","مقدمة قسم الموشن","ta"],["engSub","الشهادة والجامعة"],["engProject","مشروع التخرج","ta"],["engTools","البرامج الهندسية"],["engMember","العضوية المهنية"],["ctaTitle","عنوان قسم التواصل"],["ctaText","نص قسم التواصل","ta"],["ig","يوزر إنستغرام (مثال: treandar)"],["wa","رقم واتساب مع رمز الدولة (مثال: 9647701234567)"],["mail","البريد الإلكتروني"],["brandFull","الاسم بالفوتر"],["rights","سطر الحقوق (بعد © والسنة)"],["notice","نص حماية الحقوق","ta"]];
+const LISTS={
+ works:{h:"التصاميم",p:"ارفع صورة التصميم بأي حجم، اللوحة تصغّرها تلقائياً وتحافظ على جودتها. إذا ما رفعت صورة تظهر الرسمة التوضيحية.",f:[["t","اسم المشروع"],["tag","نوع العمل"],["d","الوصف","ta"],["c","التصنيف","sel"]],media:"img",blank:{t:"مشروع جديد",c:"id",tag:"",d:"",art:"blank",img:""}},
+ reels:{h:"فيديوهات الموشن",p:"ارفع فيديو بأي حجم (حتى 500 ميغا وأكثر). الفيديو الكبير ينضغط هنا وينقسم لأجزاء تلقائياً: خلّي الشاشة شغالة والصفحة مفتوحة، ويأخذ تقريباً نفس طول الفيديو.",f:[["t","العنوان"],["d","الوصف","ta"]],media:"vid",blank:{t:"فيديو جديد",d:"",art:"blank",m:"",mt:""}},
+ facts:{h:"أرقام الواجهة",p:"",f:[["b","الرقم أو العنوان الكبير"],["s","الوصف الصغير"]],blank:{b:"",s:""}},
+ svc:{h:"الخدمات",p:"",f:[["t","اسم الخدمة"],["d","الوصف","ta"]],blank:{t:"",d:""}},
+ tl:{h:"الخبرات",p:"",f:[["w","الفترة"],["t","المسمّى"],["d","التفاصيل","ta"]],blank:{w:"",t:"",d:""}}
+};
+const fld=(path,label,val,type)=>{const id="e-"+path.replace(/\./g,"-");let inp;if(type==="ta")inp=`<textarea id="${id}" data-k="${path}">${esc(val)}</textarea>`;else if(type==="sel")inp=`<select id="${id}" data-k="${path}">${Object.entries(CATS).map(([k,l])=>`<option value="${k}"${k===val?" selected":""}>${l}</option>`).join("")}</select>`;else inp=`<input id="${id}" data-k="${path}" value="${esc(val)}">`;return `<div class="fld"><label for="${id}">${label}</label>${inp}</div>`};
+function thumb(k,it){if(k==="works"){const img=safeUrl(it.img);const a=ART[it.art]||ART.blank;return `<div class="thumb" style="background:${a[0]?"var(--or)":"var(--tint)"}">${img?`<img src="${esc(img)}" alt="">`:`<svg viewBox="0 0 400 300">${a[1]}</svg>`}</div>`}const m=safeUrl(it.m);return `<div class="thumb v" style="background:#1b0f0a">${m&&it.mt==="video"?`<video src="${esc(m)}" muted playsinline preload="metadata"></video>`:m?`<img src="${esc(m)}" alt="">`:`<svg viewBox="0 0 180 360" preserveAspectRatio="xMidYMid slice">${RART[it.art]||RART.blank}</svg>`}</div>`}
+function edRender(){
+ const ed=$("#ed");
+ if(canEdit===null){ed.innerHTML=`<div class="gate"><h2>لحظة…</h2><p>جارِ التحقق من صلاحية التعديل.</p></div>`;return}
+ if(!canEdit){ed.innerHTML=`<div class="gate"><h2>لوحة تعديل الموقع</h2><p>اكتب كلمة السر (رمز GitHub مالتك). تنحفظ بهذا الجهاز وما تحتاج تكتبها كل مرة.</p><div class="fld" style="text-align:start"><label for="tok">كلمة السر</label><input id="tok" type="password" autocomplete="current-password" dir="ltr"></div><p id="lmsg" style="min-height:1.6em"></p><div class="btns" style="justify-content:center"><button class="btn save" id="login" style="background:var(--or);color:#fff;border-color:var(--or)">دخول</button><a class="btn" style="color:var(--or)" href="#top">عرض الموقع</a></div></div>`;return}
+ if(false){ed.innerHTML=`<div class="gate"><h2>هذا الرابط لصاحب الموقع فقط</h2><p>التعديل متاح لمحمد زهير بعد تسجيل الدخول. تقدر تشوف الموقع من هنا.</p><a class="btn" style="color:var(--or)" href="#top">عرض الموقع</a></div>`;return}
+ let h=`<div class="ebar"><b>لوحة تعديل الموقع</b><span id="msg">${dirty?"عندك تعديلات غير محفوظة":"كل شي محفوظ"}</span><div class="irow"><a class="btn" href="#top">معاينة</a><button class="btn" id="logout">خروج</button><button class="btn save" id="save" ${dirty&&!saving?"":"disabled"}>${saving?"جارِ الحفظ…":"حفظ ونشر"}</button></div></div>`;
+ h+=`<section class="es"><h3>النصوص والتواصل</h3><p class="h">أي تغيير هنا يظهر بالموقع بعد ما تضغط «حفظ ونشر».</p><div class="item"><div class="thumb"><img src="${esc(safeUrl(D.t.photo)||"me.jpg")}" alt=""></div><div><div class="fld"><label for="up-photo">صورتك الشخصية</label><input type="file" id="up-photo" data-up="photo" accept="image/*"></div></div></div>${TF.map(([k,l,ty])=>fld("t."+k,l,D.t[k],ty)).join("")}</section>`;
+ for(const k of["works","reels","facts","svc","tl"]){const L=LISTS[k];h+=`<section class="es"><h3>${L.h}</h3>${L.p?`<p class="h">${L.p}</p>`:""}`;
+  h+=D[k].map((it,i)=>`<div class="item${L.media?"":" nm"}">${L.media?`<div>${thumb(k,it)}<label class="up">${L.media==="img"?"رفع صورة":"رفع فيديو أو صورة"}<input type="file" id="up-${k}-${i}" data-up="${k}.${i}" accept="${L.media==="img"?"image/*":"video/*,image/*"}"></label>${PEND(k,i)}</div>`:""}<div>${L.f.map(([f,l,ty])=>fld(`${k}.${i}.${f}`,l,it[f],ty)).join("")}<div class="irow"><button class="mini" data-mv="${k}.${i}.-1" ${i?"":"disabled"}>تقديم</button><button class="mini" data-mv="${k}.${i}.1" ${i<D[k].length-1?"":"disabled"}>تأخير</button>${L.media&&(it.img||it.m)?`<button class="mini" data-rm="${k}.${i}">إزالة الملف</button>`:""}<button class="mini del" data-del="${k}.${i}">حذف</button></div></div></div>`).join("");
+  h+=`<button class="mini add" data-add="${k}">+ إضافة</button></section>`}
+ ed.innerHTML=h;
+}
+const setMsg=s=>{const m=$("#msg");if(m)m.textContent=s};
+const markDirty=()=>{dirty=true;setMsg("عندك تعديلات غير محفوظة");const b=$("#save");if(b&&!saving)b.disabled=false};
+$("#ed").addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;const p=k.split(".");let o=D;for(let i=0;i<p.length-1;i++)o=o[p[i]];o[p[p.length-1]]=e.target.value;markDirty()});
+$("#ed").addEventListener("change",async e=>{const up=e.target.dataset.up;if(!up)return;const f=e.target.files&&e.target.files[0];if(!f)return;const[k,i]=up.split(".");const isV=f.type.startsWith("video");if(isV&&f.size>LIM){pend[up]=f;edRender();setMsg(`الفيديو ${fmt(f.size)}، اضغط «ضغط ورفع» تحته`);return}setMsg("جارِ تجهيز الملف…");try{let file=f;if(!isV){try{file=await shrinkImg(f)}catch(er){if(f.size>LIM)throw new Error("big")}}if(file.size>LIM)throw new Error("big");setMsg("جارِ رفع الملف…");const r=await uploader.upload(file);const url=r.url||("/_blob/"+r.id);if(k==="photo")D.t.photo=url;else if(k==="works")D.works[+i].img=url;else Object.assign(D.reels[+i],{m:url,mt:isV?"video":"image",parts:[url],mime:file.type});dirty=true;edRender();setMsg("انرفع الملف، اضغط «حفظ ونشر»")}catch(err){setMsg(err&&err.message==="big"?"ما گدرت أصغّر هاي الصورة، جرّب صورة JPG أو PNG":"ما انرفع الملف، جرّب مرة ثانية")}});
+$("#ed").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.id==="login"){const v=($("#tok")||{}).value||"";TOK=v.trim();const lm=$("#lmsg");lm.textContent="جارِ التحقق…";if(await ghCheck()){try{localStorage.setItem("tr_tok",TOK)}catch(x){}canEdit=true;D=clone(C);edRender()}else{lm.textContent="كلمة السر غلط أو ما بيها صلاحية التعديل"}return}
+ if(b.id==="logout"){try{localStorage.removeItem("tr_tok")}catch(x){}TOK="";canEdit=false;edRender();return}
+ if(b.dataset.raw){const key=b.dataset.raw,f=pend[key];if(!f||busy)return;busy=true;const i=+key.split(".")[1];b.disabled=true;try{setMsg("جارِ رفع الفيديو بأجزاء…");const parts=await upParts(f,(a,n)=>{b.textContent=`جارِ الرفع ${a}/${n}`});Object.assign(D.reels[i],{m:parts[0],mt:"video",parts,mime:f.type||"video/mp4"});delete pend[key];dirty=true;busy=false;edRender();setMsg(`انرفع بـ ${parts.length} أجزاء. اضغط «حفظ ونشر»`)}catch(err){busy=false;b.disabled=false;b.textContent="رفع بدون ضغط";setMsg("ما كمل الرفع، جرّب مرة ثانية")}return}
+ if(b.dataset.comp){const key=b.dataset.comp,f=pend[key];if(!f||busy)return;busy=true;const i=+key.split(".")[1];b.disabled=true;try{setMsg("جارِ الضغط… خلّي الشاشة شغالة والصفحة مفتوحة");const out=await reencode(f,p=>{b.textContent=`جارِ الضغط ${Math.round(p*100)}%`});if(!out.size)throw new Error("empty");b.textContent="جارِ الرفع…";const parts=await upParts(out,(a,n)=>{b.textContent=`جارِ الرفع ${a}/${n}`});Object.assign(D.reels[i],{m:parts[0],mt:"video",parts,mime:out.type});delete pend[key];dirty=true;busy=false;edRender();setMsg(`خلص: صار ${fmt(out.size)}${parts.length>1?` بـ ${parts.length} أجزاء`:""}. اضغط «حفظ ونشر»`)}catch(err){busy=false;b.disabled=false;b.textContent="ضغط ورفع";setMsg(err&&err.message==="stall"?"الفيديو وقف بنص الضغط. جرّب مرة ثانية وخلّي الصفحة گدامك، أو اختار «رفع بدون ضغط»":"ما گدرت أضغط الفيديو بهذا المتصفح، اختار «رفع بدون ضغط»")}return}
+ if(b.id==="save"){if(saving||!dirty)return;saving=true;edRender();try{await ghSave(D);C=clone(D);dirty=false;saving=false;edRender();setMsg("انحفظ ✓ الموقع يتحدّث خلال دقيقة")}catch(err){saving=false;edRender();setMsg("ما انحفظ، تأكد من الإنترنت وجرّب مرة ثانية")}return}
+ if(b.dataset.add){const k=b.dataset.add;D[k].push(clone(LISTS[k].blank));dirty=true;edRender();return}
+ if(b.dataset.del){const[k,i]=b.dataset.del.split(".");D[k].splice(+i,1);dirty=true;edRender();return}
+ if(b.dataset.rm){const[k,i]=b.dataset.rm.split(".");if(k==="works")D.works[+i].img="";else{D.reels[+i].m="";D.reels[+i].mt="";D.reels[+i].parts=[]}dirty=true;edRender();return}
+ if(b.dataset.mv){const[k,i,d]=b.dataset.mv.split(".");const a=+i,z=a+(+d);if(z<0||z>=D[k].length)return;[D[k][a],D[k][z]]=[D[k][z],D[k][a]];dirty=true;edRender()}
+});
+function route(){const ed=location.hash==="#edit";document.body.classList.toggle("edit",ed);if(ed){if(!D)D=clone(C);edRender();window.scrollTo(0,0)}else{if(D&&!dirty)D=null;render()}}
+window.addEventListener("hashchange",route);
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+
+render();route();
+(async()=>{
+ try{const r=await fetch("content.json?v="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();C=merge(j.data||j);if(!document.body.classList.contains("edit"))render();else if(!dirty){D=clone(C)}}}catch(x){}
+ canEdit=await ghCheck();assets=true;db=true;
+ if(document.body.classList.contains("edit")){if(!dirty)D=clone(C);edRender()}
+})();
+{const intro=$("#intro"),tp=$("#tp"),tm=$("#tm"),nm=$("#iname"),hint=$("#hint"),cur=$("#curtain");const red=matchMedia("(prefers-reduced-motion: reduce)").matches;const cl=x=>Math.max(0,Math.min(1,x));const ez=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};let tick=false;
+const upd=()=>{tick=false;if(red||document.body.classList.contains("edit"))return;const r=intro.getBoundingClientRect();const p=cl(-r.top/Math.max(1,r.height-innerHeight));tp.style.strokeDashoffset=String(1-ez(p,0,.3));tp.style.fillOpacity=String(ez(p,.22,.38));const sh=ez(p,.38,.62);tm.style.transform=`translate(-50%,calc(-56% - ${sh*16}vh)) scale(${1-sh*.42}) rotate(${(1-ez(p,0,.3))*-8}deg)`;nm.style.opacity=String(ez(p,.45,.62));nm.style.transform=`translateY(${(1-ez(p,.45,.62))*40}px)`;hint.style.opacity=String(1-ez(p,0,.08));cur.style.clipPath=`inset(${(1-ez(p,.8,1))*100}% 0 0 0)`};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();
+/* gentle auto-draw on first load so the mark is never empty */
+if(!red&&scrollY<10){let t0=null;const intro0=tm=>{};const step=ts=>{if(scrollY>10)return;t0=t0??ts;const k=cl((ts-t0)/1600);tp.style.strokeDashoffset=String(1-k*.85);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}}
+}
+</script>
+</body>
+</html>
