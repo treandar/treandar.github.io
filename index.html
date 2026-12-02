@@ -146,10 +146,10 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);ga
 footer b{font:700 18px "Readex Pro",sans-serif;color:#fff}
 footer p{font-size:14.5px;line-height:1.8;color:#c9b2a8}
 footer .inst{margin-top:14px;color:#fff;border-color:#e5421b;background:#e5421b;min-height:44px}
-footer .elink{display:inline-block;margin-top:12px;font-size:13px;color:#8a7068;text-decoration:none;opacity:.7}
-footer .elink:hover{opacity:1;color:#fff}
 footer .ihint{margin-top:10px;font-size:13.5px}
 footer .rights{color:#fff;font-weight:600;margin-top:6px}
+#efab{position:fixed;z-index:40;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;display:inline-flex;align-items:center;gap:6px;min-height:52px;padding:0 20px;border-radius:999px;background:#1b0f0a;color:#fff;border:2px solid #e5421b;font:700 16px "Readex Pro",sans-serif;text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+#efab[hidden],body.edit #efab{display:none}
 /* intro */
 .intro{position:relative;height:250vh;background:#1b0f0a;color:#fff}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
@@ -301,13 +301,14 @@ body.edit #ed{display:block}
 
 <footer>
   <div class="wrap">
-    <div><b data-t="brandFull"></b><p class="rights" id="copy"></p><button class="btn inst" id="inst" hidden>تثبيت تطبيق ترندر</button><a class="elink" href="#edit">لوحة التعديل</a><p class="ihint" id="ihint" hidden>على الآيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</p></div>
+    <div><b data-t="brandFull"></b><p class="rights" id="copy"></p><button class="btn inst" id="inst" hidden>تثبيت تطبيق ترندر</button><p class="ihint" id="ihint" hidden>على الآيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</p></div>
     <p data-t="notice"></p>
   </div>
 </footer>
 </div>
 
 <main id="ed" aria-label="لوحة التعديل"></main>
+<a id="efab" href="#edit" hidden>✏️ تعديل الموقع</a>
 
 <script>
 {
@@ -452,6 +453,8 @@ window.addEventListener("hashchange",route);
 window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
 
 render();route();
+{const fab=$("#efab");const sync=()=>{let has=false;try{has=!!localStorage.getItem("tr_tok")}catch(x){}fab.hidden=!has};sync();addEventListener("hashchange",sync);addEventListener("storage",sync);
+let n=0,t0=0;$("#copy").addEventListener("click",()=>{const t=Date.now();n=t-t0<700?n+1:1;t0=t;if(n>=5){n=0;location.hash="edit"}});}
 if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
 {let dp=null;const ib=$("#inst"),ih=$("#ihint");const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;if(!standalone)ib.hidden=false});
