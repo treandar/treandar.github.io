@@ -18,38 +18,50 @@
    {
     "art": "blank",
     "d": "شرح و مونتاج ابداعي يتناسب مع الزبون المستهدف",
-    "m": "",
+    "m": "media/identity-ad.mp4",
     "mime": "video/mp4",
-    "mt": "",
-    "parts": [],
-    "t": "اعلان لصفحة تصميم هويات بصرية"
+    "mt": "video",
+    "parts": [
+     "media/identity-ad.mp4"
+    ],
+    "t": "اعلان لصفحة تصميم هويات بصرية",
+    "poster": "media/identity-ad.jpg"
    },
    {
     "art": "logo",
     "d": "شرح بلهجة عراقية تشرح العرض بوضوح.",
-    "m": "",
+    "m": "media/spe-reel.mp4",
     "mime": "video/mp4",
-    "mt": "",
-    "parts": [],
-    "t": "ريل موشن لمنظمة SPE"
+    "mt": "video",
+    "parts": [
+     "media/spe-reel.mp4"
+    ],
+    "t": "ريل موشن لمنظمة SPE",
+    "poster": "media/spe-reel.jpg"
    },
    {
     "art": "interior",
     "d": "تحويل رندرات معمارية لمشاهد سينمائية بالذكاء الاصطناعي مع موسيقى.",
-    "m": "",
+    "m": "media/interior.mp4",
     "mime": "video/mp4",
-    "mt": "",
-    "parts": [],
-    "t": "فيديوهات تصميم داخلي"
+    "mt": "video",
+    "parts": [
+     "media/interior.mp4"
+    ],
+    "t": "فيديوهات تصميم داخلي",
+    "poster": "media/interior.jpg"
    },
    {
     "art": "zoom",
     "d": "Case Study لهوية علامة نظارات بتعليق صوتي.",
-    "m": "",
+    "m": "media/zoom-case-study.mp4",
     "mime": "video/mp4",
-    "mt": "",
-    "parts": [],
-    "t": "ريل هوية ZOOM"
+    "mt": "video",
+    "parts": [
+     "media/zoom-case-study.mp4"
+    ],
+    "t": "ريل هوية ZOOM",
+    "poster": "media/zoom-case-study.jpg"
    },
    {
     "art": "elite",
@@ -63,11 +75,14 @@
    {
     "art": "blank",
     "d": "شرح بستايل قوي و مختلف و جذاب لمتجر العاب",
-    "m": "",
+    "m": "media/game-store-cartoon.mp4",
     "mime": "video/mp4",
-    "mt": "",
-    "parts": [],
-    "t": "اعلان كارتوني لمتجر العاب"
+    "mt": "video",
+    "parts": [
+     "media/game-store-cartoon.mp4"
+    ],
+    "t": "اعلان كارتوني لمتجر العاب",
+    "poster": "media/game-store-cartoon.jpg"
    }
   ],
   "svc": [
