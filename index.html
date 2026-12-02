@@ -9,6 +9,11 @@
 <meta property="og:description" content="هويات بصرية، تصاميم سوشيال ميديا، وموشن جرافيك.">
 <meta property="og:image" content="me.jpg">
 <meta name="theme-color" content="#e5421b">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icons/apple-view.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ترندر">
 <meta name="gh-repo" content="treandar/treandar.github.io">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-135 -20 270 260%27%3E%3Crect x=%27-135%27 y=%27-20%27 width=%27270%27 height=%27260%27 rx=%2750%27 fill=%27%23e5421b%27/%3E%3Cpath d=%27M-115 30L-56 0H56L115 30L56 60H20L11 187L0 220L-11 187L-20 60H-56Z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -140,6 +145,8 @@ footer{background:#1b0f0a;color:#e9d6cd}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;padding-block:36px}
 footer b{font:700 18px "Readex Pro",sans-serif;color:#fff}
 footer p{font-size:14.5px;line-height:1.8;color:#c9b2a8}
+footer .inst{margin-top:14px;color:#fff;border-color:#e5421b;background:#e5421b;min-height:44px}
+footer .ihint{margin-top:10px;font-size:13.5px}
 footer .rights{color:#fff;font-weight:600;margin-top:6px}
 /* intro */
 .intro{position:relative;height:250vh;background:#1b0f0a;color:#fff}
@@ -292,7 +299,7 @@ body.edit #ed{display:block}
 
 <footer>
   <div class="wrap">
-    <div><b data-t="brandFull"></b><p class="rights" id="copy"></p></div>
+    <div><b data-t="brandFull"></b><p class="rights" id="copy"></p><button class="btn inst" id="inst" hidden>تثبيت تطبيق ترندر</button><p class="ihint" id="ihint" hidden>على الآيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</p></div>
     <p data-t="notice"></p>
   </div>
 </footer>
@@ -432,6 +439,11 @@ window.addEventListener("hashchange",route);
 window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
 
 render();route();
+if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
+{let dp=null;const ib=$("#inst"),ih=$("#ihint");const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;if(!standalone)ib.hidden=false});
+ib.addEventListener("click",async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true});
+if(!standalone&&/iphone|ipad|ipod/i.test(navigator.userAgent))ih.hidden=false;}
 (async()=>{
  try{const r=await fetch("content.json?v="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();C=merge(j.data||j);if(!document.body.classList.contains("edit"))render();else if(!dirty){D=clone(C)}}}catch(x){}
  canEdit=await ghCheck();assets=true;db=true;

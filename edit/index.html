@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تعديل الموقع · ترندر</title>
+<link rel="manifest" href="/edit/manifest.json"><link rel="icon" href="/icons/edit-192.png"><link rel="apple-touch-icon" href="/icons/apple-edit.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="تعديل الموقع"><meta name="theme-color" content="#e5421b"><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:light-dark(#fff,#140b07);color:light-dark(#1b0f0a,#fbefe9);font:16.5px/1.7 "IBM Plex Sans Arabic",sans-serif;padding:24px 16px;box-sizing:border-box}
+main{max-width:440px;text-align:center}
+img{width:96px;height:96px;border-radius:22px}
+h1{font:700 30px/1.2 "Readex Pro",sans-serif;margin:18px 0 8px}
+p{color:light-dark(#6b5650,#c9b2a8);margin:0 0 22px}
+.b{display:flex;flex-direction:column;gap:12px}
+a,button{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font:500 17px "Readex Pro",sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid #e5421b;background:none;color:#e5421b}
+.p{background:#e5421b;color:#fff}
+small{display:block;margin-top:16px;color:light-dark(#6b5650,#c9b2a8);font-size:14px}
+[hidden]{display:none!important}
+</style></head><body><main>
+<img src="/icons/edit-192.png" alt="">
+<h1>تطبيق تعديل الموقع</h1>
+<p>ثبّته على جهازك حتى تفتح لوحة التعديل بضغطة وحدة، مثل أي تطبيق.</p>
+<div class="b"><button class="p" id="inst" hidden>تثبيت التطبيق</button><a class="p" href="/#edit" id="open">فتح لوحة التعديل</a></div>
+<small id="ios" hidden>على الآيفون: اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</small>
+<small id="other">إذا ما طلع زر «تثبيت التطبيق»: افتح قائمة المتصفح ⋮ واختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</small>
+</main><script>
+if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});
+if(matchMedia("(display-mode: standalone)").matches||navigator.standalone)location.replace("/#edit");
+let dp=null;const ib=document.getElementById("inst"),op=document.getElementById("open");
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;ib.hidden=false;op.classList.remove("p")});
+ib.onclick=async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(x){}dp=null;ib.hidden=true;op.classList.add("p")};
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)){document.getElementById("ios").hidden=false;document.getElementById("other").hidden=true}
+</script></body></html>
