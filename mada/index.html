@@ -239,6 +239,51 @@ button.wk:hover .open,button.wk:focus-visible .open{opacity:1}
 .lbp{overflow-y:auto;padding:0 max(4vw,14px) 30px;display:grid;gap:14px;justify-items:center}
 .lbp img{width:min(720px,100%);height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.4);background:#fff}
 @media(max-width:900px){.works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.wk.wide .th{aspect-ratio:16/9}
+.deckc .th{background:#0b1d36}
+.cyc{position:absolute;inset:0}
+.cyc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s,transform 2.6s cubic-bezier(.2,.7,.2,1)}
+.cyc img.on{opacity:1;transform:scale(1)}
+.deckc .play{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(254,66,64,.92);color:#fff;box-shadow:0 0 0 0 rgba(254,66,64,.5);animation:ping 2.2s infinite;transition:transform .3s}
+.deckc:hover .play{transform:scale(1.12)}
+@keyframes ping{70%{box-shadow:0 0 0 18px rgba(254,66,64,0)}100%{box-shadow:0 0 0 0 rgba(254,66,64,0)}}
+.deckc .cnt{position:absolute;top:10px;inset-inline-start:10px;background:rgba(0,20,45,.85);color:#fff;font-size:12px;padding:3px 9px;border-radius:99px}
+.deckc .bar2{position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--coral);transform:scaleX(0);transform-origin:right}
+[dir=ltr] .deckc .bar2{transform-origin:left}
+.dk{position:fixed;inset:0;z-index:80;background:radial-gradient(circle at 50% 40%,#0e2a50,#000a18 70%);color:#fff;display:grid;grid-template-rows:auto 1fr auto auto;animation:fd .35s both}
+.dk[hidden]{display:none}
+.dkh{display:flex;align-items:center;gap:12px;padding:12px max(4vw,14px)}
+.dkh h3{flex:1;font-size:17px}
+.dkh .n{font-variant-numeric:tabular-nums;color:#9fb0cc;font-size:14px;white-space:nowrap}
+.segs{display:flex;gap:4px;padding:0 max(4vw,14px)}
+.segs i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}
+.segs i b{display:block;height:100%;background:var(--coral);transform:scaleX(0);transform-origin:right}
+[dir=ltr] .segs i b{transform-origin:left}
+.segs i.done b{transform:none}
+.dkst{position:relative;display:grid;place-items:center;padding:16px max(4vw,14px);perspective:1600px;overflow:hidden;touch-action:pan-y}
+.sl{position:absolute;width:min(1100px,92vw,calc((100vh - 230px)*16/9));aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.55);background:#fff}
+.sl img{width:100%;height:100%;object-fit:cover;display:block}
+.sl.kb img{animation:kb 6s ease-out both}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+.t-zoom-in{animation:tzi .9s cubic-bezier(.2,.8,.2,1) both}@keyframes tzi{from{opacity:0;transform:scale(.8);filter:blur(10px)}}
+.t-zoom-out{animation:tzo .9s cubic-bezier(.4,0,.2,1) both}@keyframes tzo{to{opacity:0;transform:scale(1.15);filter:blur(10px)}}
+.t-slide-in{animation:tsi .9s cubic-bezier(.2,.8,.2,1) both}@keyframes tsi{from{transform:translateX(calc(var(--dir)*-110%)) rotate(calc(var(--dir)*-4deg))}}
+.t-slide-out{animation:tso .9s cubic-bezier(.4,0,.2,1) both}@keyframes tso{to{transform:translateX(calc(var(--dir)*60%)) scale(.85);opacity:0}}
+.t-flip-in{animation:tfi 1s cubic-bezier(.2,.8,.2,1) both;transform-origin:center}@keyframes tfi{from{transform:rotateY(calc(var(--dir)*-80deg)) translateZ(-200px);opacity:0}}
+.t-flip-out{animation:tfo 1s cubic-bezier(.4,0,.2,1) both}@keyframes tfo{to{transform:rotateY(calc(var(--dir)*80deg)) translateZ(-200px);opacity:0}}
+.t-wipe-in{animation:twi 1s cubic-bezier(.6,0,.2,1) both}@keyframes twi{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(75% at 50% 50%)}}
+.t-wipe-out{animation:two 1s both}@keyframes two{to{opacity:.3;transform:scale(.95)}}
+.dkc{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px}
+.dkc button{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .2s,transform .2s}
+.dkc button:hover{background:var(--coral);transform:scale(1.08)}
+.dkc .pp{width:58px;height:58px;background:var(--coral)}
+[dir=rtl] .dkc .ar{transform:scaleX(-1)}
+.thm{display:flex;gap:8px;overflow-x:auto;padding:8px max(4vw,14px) 16px;scroll-snap-type:x mandatory}
+.thm button{flex:none;width:112px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;opacity:.55;transition:opacity .25s,border-color .25s,transform .25s;scroll-snap-align:center;background:#fff}
+.thm button.on{opacity:1;border-color:var(--coral);transform:translateY(-3px)}
+.thm img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:600px){.thm button{width:84px}.dkst{padding-block:8px}}
 </style>
 <section class="band" id="work"><div class="wrap">
   <h2 data-t="wkTitle">أعمالنا السابقة</h2>
@@ -279,6 +324,7 @@ footer .brand{color:#fff;font-size:18px}footer .brand img{width:28px}
   <a class="btn ig" href="#" target="_blank" rel="noopener" data-t="ctaOrder">اطلب عبر انستغرام</a>
 </div></section>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbT"><div class="lbh"><h3 id="lbT"></h3><button class="lbx" id="lbX" type="button" aria-label="إغلاق">×</button></div><div class="lbp" id="lbP"></div></div>
+<div class="dk" id="dk" hidden role="dialog" aria-modal="true" aria-labelledby="dkT"><div class="dkh"><h3 id="dkT"></h3><span class="n" id="dkN" dir="ltr"></span><button class="lbx" id="dkX" type="button" aria-label="إغلاق">×</button></div><div><div class="segs" id="dkS"></div><div class="dkst" id="dkSt" style="height:calc(100vh - 230px)"></div></div><div class="dkc"><button type="button" id="dkP" aria-label="السابق"><svg class="ar" width="22" height="22" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><button type="button" class="pp" id="dkPP" aria-label=""></button><button type="button" id="dkNx" aria-label="التالي"><svg class="ar" width="22" height="22" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div><div class="thm" id="dkTh"></div></div>
 <footer>
   <a class="brand" href="#top"><img src="logo.png" alt=""><span data-t="brand">مدى</span></a>
   <span data-t="foot">مدى للخدمات الطلابية</span>
@@ -289,8 +335,8 @@ footer .brand{color:#fff;font-size:18px}footer .brand img{width:28px}
 const IG='https://ig.me/m/mad0a_';
 const K=n=>n+(n===1?'':'');
 const tx={
-ar:{brand:'مدى',nServices:'خدماتنا',nPrices:'الأسعار',nWork:'أعمالنا',nOrder:'طريقة الطلب',heroKick:'خدمات طلابية وتعليمية',heroTitle:'مدى',heroSub:'شغلك الجامعي، مرتب وجاهز بالوقت',heroP:'بحوث تخرج، تقارير، عروض تقديمية، تنضيد وتحويل خط اليد، ملازم، سير ذاتية ودعوات. أسعار واضحة وتسليم مرتب.',ctaOrder:'اطلب عبر انستغرام',ctaPrices:'شوف الأسعار',svcTitle:'خدماتنا',svcLead:'كل اللي تحتاجه بالدراسة بمكان واحد، من التقرير الصغير لبحث التخرج الكامل.',prTitle:'الأسعار',prLead:'الأسعار بالدينار العراقي وتعتمد على عدد الصفحات أو السلايدات.',repT:'التقارير',repS:'حسب عدد الصفحات',preT:'العروض التقديمية',preS:'حسب عدد السلايدات',gradT:'بحوث التخرج',gradP:'نوعين حسب حاجتك',gradA:'تنضيد بحث جاهز',gradAP:'نفس أسعار تنضيد التقارير حسب عدد الصفحات',gradB:'بحث من الصفر',gradBP:'السعر النهائي حسب الاختصاص وعدد الفصول',gradBPrice:'300 – 500 ألف',prNote:'باقي الخدمات (التنضيد وتحويل خط اليد، الملازم، السير الذاتية، الدعوات) سعرها حسب الطلب، راسلنا ونحدد لك السعر.',wkTitle:'أعمالنا السابقة',wkLead:'نماذج من شغلنا لكل خدمة.',ordTitle:'شلون تطلب؟',s1:'راسلنا على انستغرام',s1p:'اكتب نوع الخدمة والموضوع.',s2:'حدد التفاصيل',s2p:'عدد الصفحات أو السلايدات، وموعد التسليم.',s3:'استلم شغلك',s3p:'نرسلك الملف جاهز ومرتب بالوقت المتفق عليه.',igT:'جاهزين نشتغل على طلبك',igP:'دز لنا رسالة على انستغرام وخلّي الباقي علينا.',foot:'مدى للخدمات الطلابية',lang:'English',pages:'صفحة',slides:'سلايد',from:'من',to:'إلى',k:'ألف',soon:'النموذج ينضاف قريباً',view:'تصفح التقرير',sample:'نموذج',ask:'السعر حسب الطلب',fromP:'من 10 آلاف'},
-en:{brand:'MADA',nServices:'Services',nPrices:'Prices',nWork:'Our work',nOrder:'How to order',heroKick:'Student & academic services',heroTitle:'MADA',heroSub:'Your university work, polished and on time',heroP:'Graduation research, reports, presentations, typing and handwriting conversion, study booklets, CVs and invitations. Clear prices, tidy delivery.',ctaOrder:'Order on Instagram',ctaPrices:'See prices',svcTitle:'Our services',svcLead:'Everything you need for your studies in one place, from a short report to a full graduation project.',prTitle:'Prices',prLead:'Prices are in Iraqi dinars and depend on the number of pages or slides.',repT:'Reports',repS:'By number of pages',preT:'Presentations',preS:'By number of slides',gradT:'Graduation research',gradP:'Two options, depending on what you need',gradA:'Typing a ready research',gradAP:'Same as report typing prices, by page count',gradB:'Research from scratch',gradBP:'Final price depends on the field and number of chapters',gradBPrice:'300,000 – 500,000 IQD',prNote:'Other services (typing and handwriting conversion, booklets, CVs, invitations) are priced per request. Message us for a quote.',wkTitle:'Previous work',wkLead:'Samples of our work for each service.',ordTitle:'How to order',s1:'Message us on Instagram',s1p:'Tell us the service and the topic.',s2:'Set the details',s2p:'Number of pages or slides, and your deadline.',s3:'Get your work',s3p:'We send you the finished file on the agreed date.',igT:'Ready to work on your order',igP:'Send us a message on Instagram and leave the rest to us.',foot:'MADA Student Services',lang:'العربية',pages:'pages',slides:'slides',from:'',to:'–',k:',000 IQD',soon:'Sample coming soon',view:'View report',sample:'Sample',ask:'Price on request',fromP:'From 10,000 IQD'}};
+ar:{brand:'مدى',nServices:'خدماتنا',nPrices:'الأسعار',nWork:'أعمالنا',nOrder:'طريقة الطلب',heroKick:'خدمات طلابية وتعليمية',heroTitle:'مدى',heroSub:'شغلك الجامعي، مرتب وجاهز بالوقت',heroP:'بحوث تخرج، تقارير، عروض تقديمية، تنضيد وتحويل خط اليد، ملازم، سير ذاتية ودعوات. أسعار واضحة وتسليم مرتب.',ctaOrder:'اطلب عبر انستغرام',ctaPrices:'شوف الأسعار',svcTitle:'خدماتنا',svcLead:'كل اللي تحتاجه بالدراسة بمكان واحد، من التقرير الصغير لبحث التخرج الكامل.',prTitle:'الأسعار',prLead:'الأسعار بالدينار العراقي وتعتمد على عدد الصفحات أو السلايدات.',repT:'التقارير',repS:'حسب عدد الصفحات',preT:'العروض التقديمية',preS:'حسب عدد السلايدات',gradT:'بحوث التخرج',gradP:'نوعين حسب حاجتك',gradA:'تنضيد بحث جاهز',gradAP:'نفس أسعار تنضيد التقارير حسب عدد الصفحات',gradB:'بحث من الصفر',gradBP:'السعر النهائي حسب الاختصاص وعدد الفصول',gradBPrice:'300 – 500 ألف',prNote:'باقي الخدمات (التنضيد وتحويل خط اليد، الملازم، السير الذاتية، الدعوات) سعرها حسب الطلب، راسلنا ونحدد لك السعر.',wkTitle:'أعمالنا السابقة',wkLead:'نماذج من شغلنا لكل خدمة.',ordTitle:'شلون تطلب؟',s1:'راسلنا على انستغرام',s1p:'اكتب نوع الخدمة والموضوع.',s2:'حدد التفاصيل',s2p:'عدد الصفحات أو السلايدات، وموعد التسليم.',s3:'استلم شغلك',s3p:'نرسلك الملف جاهز ومرتب بالوقت المتفق عليه.',igT:'جاهزين نشتغل على طلبك',igP:'دز لنا رسالة على انستغرام وخلّي الباقي علينا.',foot:'مدى للخدمات الطلابية',lang:'English',pages:'صفحة',slides:'سلايد',from:'من',to:'إلى',k:'ألف',soon:'النموذج ينضاف قريباً',play:'تشغيل',pause:'إيقاف',view:'تصفح التقرير',sample:'نموذج',ask:'السعر حسب الطلب',fromP:'من 10 آلاف'},
+en:{brand:'MADA',nServices:'Services',nPrices:'Prices',nWork:'Our work',nOrder:'How to order',heroKick:'Student & academic services',heroTitle:'MADA',heroSub:'Your university work, polished and on time',heroP:'Graduation research, reports, presentations, typing and handwriting conversion, study booklets, CVs and invitations. Clear prices, tidy delivery.',ctaOrder:'Order on Instagram',ctaPrices:'See prices',svcTitle:'Our services',svcLead:'Everything you need for your studies in one place, from a short report to a full graduation project.',prTitle:'Prices',prLead:'Prices are in Iraqi dinars and depend on the number of pages or slides.',repT:'Reports',repS:'By number of pages',preT:'Presentations',preS:'By number of slides',gradT:'Graduation research',gradP:'Two options, depending on what you need',gradA:'Typing a ready research',gradAP:'Same as report typing prices, by page count',gradB:'Research from scratch',gradBP:'Final price depends on the field and number of chapters',gradBPrice:'300,000 – 500,000 IQD',prNote:'Other services (typing and handwriting conversion, booklets, CVs, invitations) are priced per request. Message us for a quote.',wkTitle:'Previous work',wkLead:'Samples of our work for each service.',ordTitle:'How to order',s1:'Message us on Instagram',s1p:'Tell us the service and the topic.',s2:'Set the details',s2p:'Number of pages or slides, and your deadline.',s3:'Get your work',s3p:'We send you the finished file on the agreed date.',igT:'Ready to work on your order',igP:'Send us a message on Instagram and leave the rest to us.',foot:'MADA Student Services',lang:'العربية',pages:'pages',slides:'slides',from:'',to:'–',k:',000 IQD',soon:'Sample coming soon',play:'Play',pause:'Pause',view:'View report',sample:'Sample',ask:'Price on request',fromP:'From 10,000 IQD'}};
 const reports=[[3,6,10],[7,9,15],[10,15,20],[16,20,25],[21,25,30],[26,30,35]];
 const pres=[[2,3,10],[4,6,15],[7,9,20],[10,14,25],[15,19,30],[20,25,35]];
 const ico={
@@ -311,12 +357,17 @@ const svcs=[
 {id:'inv',ar:['دعوات المناسبات','دعوات تخرج وأعراس ومناسبات بتصميم أنيق.'],en:['Event invitations','Elegant invitations for graduations, weddings and events.'],p:'ask'}];
 // أعمال سابقة: ضيف الصور هنا لاحقاً (img: 'works/report-1.jpg')
 const R=(id,n,ar,en,far,fen,lang)=>({img:`works/${id}-1.jpg`,pages:Array.from({length:n},(_,i)=>`works/${id}-${i+1}.jpg`),n,ar,en,far,fen,lang});
+const D=(id,n,ar,en,far,fen)=>({deck:true,img:`works/${id}-1.jpg`,pages:Array.from({length:n},(_,i)=>`works/${id}-${i+1}.jpg`),n,ar,en,far,fen,lang:'EN'});
 const works={research:[],report:[
 R('r1',7,'طريقة القوى','Force Method','هندسة','Engineering','EN'),
 R('r2',8,'تحليل المواد الإنشائية في المباني المجاورة','Construction Materials Field Study','هندسة البناء','Construction Eng.','AR'),
 R('r3',10,'ظاهرة الطرف الشبحي','Phantom Limb Phenomena','الطب الحياتي','Biomedical Eng.','EN'),
 R('r4',5,'جريمة تجفيف الأهوار في العراق','Draining of the Iraqi Marshes','إدارة واقتصاد','Admin & Economics','AR')],
-pres:[],type:[],edu:[],cv:[],inv:[]};
+pres:[
+D('p1',15,'معمارية التخزين الرقمي','The Architecture of Digital Storage','فيزياء وإلكترونيات','Physics & Electronics'),
+D('p2',11,'التحكم التنبؤي المعزز بالذكاء الاصطناعي','AI-Enhanced Model Predictive Control','هندسة التحكم','Control Eng.'),
+D('p3',11,'أنظمة التشغيل: التعريف والأهداف والأنواع','Operating Systems: Definitions, Goals & Types','حاسبات','Computer Science'),
+D('p4',15,'القيم الذاتية في تحسين التعلم العميق','Eigenvalues in Deep Learning Optimization','ذكاء اصطناعي','AI & Mathematics')],type:[],edu:[],cv:[],inv:[]};
 let L='ar',cur='report';
 try{L=localStorage.getItem('mada-lang')||'ar'}catch(e){}
 const $=s=>document.querySelector(s);
@@ -340,16 +391,42 @@ function render(){
 function renderWorks(){
   const list=works[cur],wide=cur==='pres';
   const items=[0,1,2,3].map(i=>list[i]);
-  $('#works').innerHTML=items.map((w,i)=>w?`<button class="wk full${wide?' wide':''}" type="button" data-i="${i}"><div class="th"><img src="${w.img}" alt="${w[L]}" loading="lazy"><span class="open">${t('view')}</span></div><div class="cap">${w[L]}<small>${L==='ar'?w.far:w.fen} · ${w.n} ${t('pages')} · ${w.lang}</small></div></button>`:`<div class="wk${wide?' wide':''}"><div class="th">${t('soon')}</div><div class="cap">${t('sample')} ${i+1}</div></div>`).join('');
+  $('#works').innerHTML=items.map((w,i)=>w?(w.deck?`<button class="wk full wide deckc" type="button" data-i="${i}"><div class="th"><div class="cyc">${w.pages.map((src,k)=>`<img ${k?'data-src':'src'}="${src}" alt="" class="${k?'':'on'}">`).join('')}</div><span class="play"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span><span class="cnt">${w.n} ${t('slides')}</span><i class="bar2"></i></div><div class="cap">${w[L]}<small>${L==='ar'?w.far:w.fen} · ${w.n} ${t('slides')}</small></div></button>`:`<button class="wk full${wide?' wide':''}" type="button" data-i="${i}"><div class="th"><img src="${w.img}" alt="${w[L]}" loading="lazy"><span class="open">${t('view')}</span></div><div class="cap">${w[L]}<small>${L==='ar'?w.far:w.fen} · ${w.n} ${t('pages')} · ${w.lang}</small></div></button>`):`<div class="wk${wide?' wide':''}"><div class="th">${t('soon')}</div><div class="cap">${t('sample')} ${i+1}</div></div>`).join('');
 }
 document.querySelectorAll('a.ig').forEach(a=>a.href=IG);
 $('#lang').addEventListener('click',()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('mada-lang',L)}catch(e){}render()});
-$('#works').addEventListener('click',e=>{const b=e.target.closest('.wk.full');if(!b)return;const w=works[cur][+b.dataset.i];$('#lbT').textContent=w[L];$('#lbP').innerHTML=w.pages.map((src,i)=>`<img src="${src}" alt="${i+1}" loading="lazy">`).join('');$('#lb').hidden=false;document.body.style.overflow='hidden';$('#lbX').focus()});
+$('#works').addEventListener('click',e=>{const b=e.target.closest('.wk.full');if(!b)return;const w=works[cur][+b.dataset.i];if(w.deck){openDeck(w);return}$('#lbT').textContent=w[L];$('#lbP').innerHTML=w.pages.map((src,i)=>`<img src="${src}" alt="${i+1}" loading="lazy">`).join('');$('#lb').hidden=false;document.body.style.overflow='hidden';$('#lbX').focus()});
 const closeLb=()=>{$('#lb').hidden=true;document.body.style.overflow='';$('#lbP').innerHTML=''};
 $('#lbX').addEventListener('click',closeLb);$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#lb').hidden)closeLb()});
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.dataset.id;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x.dataset.id===cur));renderWorks()});
 render();
+
+{const dk=$('#dk'),st=$('#dkSt'),FX=['zoom','slide','flip','wipe'],DUR=4200,RM=matchMedia('(prefers-reduced-motion:reduce)').matches;let D=null,i=0,tm=null,playing=true,t0=0,raf=0,cnt=0;
+const icPlay='<svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>',icPause='<svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>';
+function setPP(){$('#dkPP').innerHTML=playing?icPause:icPlay;$('#dkPP').setAttribute('aria-label',t(playing?'pause':'play'))}
+function segs(){[...$('#dkS').children].forEach((s,k)=>{s.classList.toggle('done',k<i);s.firstChild.style.transform=k<i?'none':'scaleX(0)'})}
+function tick(){cancelAnimationFrame(raf);if(!playing)return;const seg=$('#dkS').children[i]?.firstChild;const f=()=>{const p=Math.min(1,(performance.now()-t0)/DUR);if(seg)seg.style.transform=`scaleX(${p})`;if(p>=1){go(i+1,1)}else raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
+function go(n,dir){if(!D)return;n=(n+D.n)%D.n;const old=st.querySelector('.sl.cur');const fx=FX[cnt++%FX.length];const el=document.createElement('div');el.className='sl cur';el.style.setProperty('--dir',L==='ar'?-dir:dir);el.innerHTML=`<img src="${D.pages[n]}" alt="${n+1}">`;
+ if(old){old.classList.remove('cur','kb');if(!RM){old.style.setProperty('--dir',L==='ar'?-dir:dir);old.classList.add(`t-${fx}-out`);setTimeout(()=>old.remove(),1000)}else old.remove()}
+ st.appendChild(el);if(!RM){el.classList.add(`t-${fx}-in`);setTimeout(()=>{el.classList.remove(`t-${fx}-in`);el.classList.add('kb')},1000)}
+ i=n;$('#dkN').textContent=`${i+1} / ${D.n}`;segs();[...$('#dkTh').children].forEach((b,k)=>b.classList.toggle('on',k===i));$('#dkTh').children[i]?.scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'});
+ if(D.pages[n+1]){const im=new Image();im.src=D.pages[n+1]}t0=performance.now();tick()}
+window.openDeck=w=>{D=w;i=0;cnt=0;playing=!RM;st.innerHTML='';$('#dkT').textContent=w[L];$('#dkS').innerHTML=w.pages.map(()=>'<i><b></b></i>').join('');$('#dkTh').innerHTML=w.pages.map((src,k)=>`<button type="button" data-k="${k}" aria-label="${k+1}"><img src="${src}" alt="" loading="lazy"></button>`).join('');setPP();dk.hidden=false;document.body.style.overflow='hidden';go(0,1);$('#dkX').focus()};
+const close=()=>{dk.hidden=true;cancelAnimationFrame(raf);document.body.style.overflow='';st.innerHTML='';D=null};
+$('#dkX').addEventListener('click',close);
+$('#dkNx').addEventListener('click',()=>go(i+1,1));$('#dkP').addEventListener('click',()=>go(i-1,-1));
+$('#dkPP').addEventListener('click',()=>{playing=!playing;setPP();if(playing){const seg=$('#dkS').children[i]?.firstChild;const m=(seg&&+(seg.style.transform.match(/[\d.]+/)||[0])[0])||0;t0=performance.now()-m*DUR;tick()}else cancelAnimationFrame(raf)});
+$('#dkTh').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.k,+b.dataset.k>=i?1:-1)});
+document.addEventListener('keydown',e=>{if(dk.hidden)return;if(e.key==='Escape')close();const nx=L==='ar'?'ArrowLeft':'ArrowRight',pv=L==='ar'?'ArrowRight':'ArrowLeft';if(e.key===nx)go(i+1,1);if(e.key===pv)go(i-1,-1);if(e.key===' '){e.preventDefault();$('#dkPP').click()}});
+let sx=null;st.addEventListener('pointerdown',e=>sx=e.clientX);st.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40){const fwd=L==='ar'?dx>0:dx<0;go(i+(fwd?1:-1),fwd?1:-1)}});
+// card previews: cycle slides on hover / when visible on touch
+const cyc=new Map();const start=c=>{if(cyc.has(c)||RM)return;const imgs=[...c.querySelectorAll('.cyc img')],bar=c.querySelector('.bar2');imgs.forEach(m=>{if(m.dataset.src){m.src=m.dataset.src;m.removeAttribute('data-src')}});let k=0;const step=()=>{imgs[k].classList.remove('on');k=(k+1)%imgs.length;imgs[k].classList.add('on');bar.style.transition='none';bar.style.transform='scaleX(0)';requestAnimationFrame(()=>{bar.style.transition='transform 1.6s linear';bar.style.transform='scaleX(1)'})};step();cyc.set(c,setInterval(step,1600))};
+const stop=c=>{clearInterval(cyc.get(c));cyc.delete(c)};
+$('#works').addEventListener('pointerover',e=>{const c=e.target.closest('.deckc');if(c&&e.pointerType==='mouse')start(c)});
+$('#works').addEventListener('pointerout',e=>{const c=e.target.closest('.deckc');if(c&&!c.contains(e.relatedTarget))stop(c)});
+if(matchMedia('(hover:none)').matches){const vio=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?start(e.target):stop(e.target)),{threshold:.6});new MutationObserver(()=>{cyc.forEach((v,c)=>{if(!c.isConnected)stop(c)});document.querySelectorAll('.deckc').forEach(c=>vio.observe(c))}).observe($('#works'),{childList:true})}
+}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
 const rv=(sel,step=1)=>document.querySelectorAll(sel).forEach((el,i)=>{el.classList.add('rv');el.style.setProperty('--d',(i%6)*step);io.observe(el)});
 rv('.band h2');rv('.lead');rv('.svc');rv('.tbl');rv('.note');rv('.step');rv('.igb .wrap>*');rv('.tabs');
